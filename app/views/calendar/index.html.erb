@@ -1,0 +1,196 @@
+<div class="page" data-controller="activity-modal">
+  <header class="toolbar">
+    <div class="toolbar__left">
+      <h1 class="title">Work Schedule</h1>
+      <div class="subtitle">
+        Week system: Week 1 starts <%= @base_monday.strftime('%b %-d, %Y') %> (Monday)
+      </div>
+    </div>
+
+    <div class="toolbar__right">
+      <div class="upload">
+        <%= form_with url: schedule_import_path, method: :post, multipart: true, class: "upload__form" do %>
+          <input class="upload__file" type="file" name="file" accept=".csv,text/csv" required />
+          <button class="btn" type="submit">Upload CSV</button>
+        <% end %>
+        <%= button_to "Import bundled sample", schedule_import_path, method: :post, params: { use_default: 1 }, class: "btn btn--secondary" %>
+      </div>
+    </div>
+  </header>
+
+  <% if notice.present? %>
+    <div class="notice"><%= notice %></div>
+  <% end %>
+  <% if alert.present? %>
+    <div class="notice"><%= alert %></div>
+  <% end %>
+
+  <% if @needs_import %>
+    <div class="notice">
+      No activities imported yet. Click <strong>Import CSV</strong> to load <%= ScheduleConfig.data_file %>.
+    </div>
+  <% end %>
+
+  <%= form_with url: calendar_path, method: :get, data: { controller: "filters" }, class: "controls" do |f| %>
+    <div class="controls__weeks">
+      <div class="control">
+        <label class="control__label" for="start_week">Start week</label>
+        <select name="start_week" id="start_week" data-action="change->filters#submit">
+          <% @week_numbers.each do |wk| %>
+            <option value="<%= wk %>" <%= "selected" if wk == @start_week %>>
+              <%= Schedule::Week.label_for_week_number(wk) %>
+            </option>
+          <% end %>
+        </select>
+      </div>
+
+      <div class="control">
+        <label class="control__label" for="end_week">End week</label>
+        <select name="end_week" id="end_week" data-action="change->filters#submit">
+          <% @week_numbers.select { |wk| wk >= @start_week }.each do |wk| %>
+            <option value="<%= wk %>" <%= "selected" if wk == @end_week %>>
+              <%= Schedule::Week.label_for_week_number(wk) %>
+            </option>
+          <% end %>
+        </select>
+      </div>
+
+      <div class="control">
+        <div class="control__label">Visible range</div>
+        <div class="control__value">
+          <%= @range_start.strftime('%b %-d, %Y') %> – <%= @range_end.strftime('%b %-d, %Y') %>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls__filters">
+      <div class="filters__header">
+        <div class="filters__title">Spec Categories</div>
+        <div class="filters__bulk">
+          <button type="button" class="btn btn--small" data-action="click->filters#selectAllCategories">Select all</button>
+          <button type="button" class="btn btn--small btn--secondary" data-action="click->filters#deselectAllCategories">Deselect all</button>
+        </div>
+      </div>
+      <div class="filters">
+        <% @categories.each do |category| %>
+          <% color = ScheduleConfig.color_for_category(category) %>
+          <% enabled = @enabled_categories.include?(category) %>
+
+          <div class="filter">
+            <label class="filter__toggle" title="Toggle <%= category %>">
+              <input
+                type="checkbox"
+                name="categories[]"
+                value="<%= category %>"
+                <%= "checked" if enabled %>
+                data-action="change->filters#submit"
+              />
+              <span class="filter__dot" style="--dot: <%= color %>"></span>
+            </label>
+
+            <div class="filter__pill" style="--pill: <%= color %>">
+              <div class="filter__name"><%= category %></div>
+              <select name="spec_by_category[<%= category %>]" data-action="change->filters#submit">
+                <option value="">All specs</option>
+                <% Array(@specs_by_category[category]).each do |spec| %>
+                  <% selected_spec = (@selected_specs_by_category || {}).fetch(category, "").to_s %>
+                  <option value="<%= spec %>" <%= "selected" if selected_spec == spec %>><%= spec %></option>
+                <% end %>
+              </select>
+            </div>
+          </div>
+        <% end %>
+      </div>
+    </div>
+  <% end %>
+
+  <section class="calendar" data-controller="timeline">
+    <div class="hover-lines" aria-hidden="true">
+      <div class="hover-line hover-line--start" data-timeline-target="lineStart"></div>
+      <div class="hover-line hover-line--end" data-timeline-target="lineEnd"></div>
+    </div>
+    <div class="calendar__grid" style="grid-template-columns: 280px repeat(<%= @days.count %>, minmax(34px, 1fr));">
+      <div class="cell cell--header cell--sticky">Activity</div>
+      <% @days.each_with_index do |day, idx| %>
+        <div class="cell cell--header <%= "cell--monday" if day.monday? %>" data-timeline-day-index="<%= idx %>">
+          <div class="day"><%= day.strftime('%a') %></div>
+          <div class="date"><%= day.strftime('%-m/%-d') %></div>
+        </div>
+      <% end %>
+
+      <% @activities.each do |activity| %>
+        <% color = ScheduleConfig.color_for_category(activity.category) %>
+        <% visible_start = [activity.start_date, @range_start].max %>
+        <% visible_end = [activity.end_date, @range_end].min %>
+        <% start_idx = (visible_start - @range_start).to_i %>
+        <% end_idx = (visible_end - @range_start).to_i %>
+
+        <div class="cell cell--sticky row-label">
+          <div class="row-label__main">
+            <span class="row-label__code"><%= activity.activity_code %></span>
+            <span class="row-label__spec"><%= activity.faa_spec.presence || "N/A" %></span>
+            <% if activity.phase.present? %>
+              <span class="phase-badge"><%= activity.phase %></span>
+            <% end %>
+          </div>
+          <div class="row-label__sub"><%= activity.category %></div>
+        </div>
+
+        <div class="row-track" style="grid-column: 2 / span <%= @days.count %>; --days: <%= @days.count %>">
+          <div
+            class="bar"
+            style="--bar: <%= color %>; grid-column: <%= start_idx + 1 %> / <%= end_idx + 2 %>;"
+            role="button"
+            tabindex="0"
+            data-action="mouseenter->timeline#show mouseleave->timeline#hide focus->timeline#show blur->timeline#hide click->activity-modal#open keydown.enter->activity-modal#open keydown.space->activity-modal#open"
+            data-timeline-start-index="<%= start_idx %>"
+            data-timeline-end-index="<%= end_idx %>"
+            data-activity-code="<%= activity.activity_code %>"
+            data-category="<%= activity.category %>"
+            data-faa-spec="<%= activity.faa_spec.presence || 'N/A' %>"
+            data-project-spec="<%= activity.project_spec.to_s %>"
+            data-activity-description="<%= activity.activity_description.to_s %>"
+            title="<%= activity.activity_code %> (#{activity.start_date} – #{activity.end_date})"
+          >
+            <%= activity.activity_code %>
+          </div>
+        </div>
+      <% end %>
+    </div>
+
+    <% if @activities.empty? && !@needs_import %>
+      <div class="notice">No activities match the selected weeks/filters.</div>
+    <% end %>
+  </section>
+
+  <dialog class="modal" data-activity-modal-target="dialog" data-action="click->activity-modal#closeOnBackdrop">
+    <div class="modal__card">
+      <div class="modal__header">
+        <div class="modal__title">
+          <span data-activity-modal-target="activity"></span>
+        </div>
+        <button type="button" class="btn btn--small btn--secondary" data-action="click->activity-modal#close">Close</button>
+      </div>
+
+      <div class="modal__meta">
+        <div class="modal__row">
+          <div class="modal__label">Category</div>
+          <div class="modal__value" data-activity-modal-target="category"></div>
+        </div>
+        <div class="modal__row">
+          <div class="modal__label">FAA Spec</div>
+          <div class="modal__value" data-activity-modal-target="faaSpec"></div>
+        </div>
+        <div class="modal__row">
+          <div class="modal__label">Project Spec</div>
+          <div class="modal__value" data-activity-modal-target="projectSpec"></div>
+        </div>
+      </div>
+
+      <div class="modal__section">
+        <div class="modal__label">Activity Description</div>
+        <div class="modal__textbox" data-activity-modal-target="description"></div>
+      </div>
+    </div>
+  </dialog>
+</div>

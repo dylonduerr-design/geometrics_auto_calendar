@@ -1,0 +1,43 @@
+default: &default
+  base_week_monday: "2026-03-30" # Project Week 1 (Monday)
+
+  # Default schedule CSV bundled with the app (can be changed per deployment)
+  data_file: "app/assets/schedule_data/phasing_scheduler_test2.csv"
+
+  csv:
+    headers:
+      activity_code: ["Activity ID", "ActivityID", "activity_id"]
+      category: ["Category"]
+      phase: ["Phase", "PHASE"]
+      faa_spec: ["FAA Spec", "FAA_Spec", "Spec"]
+      project_spec: ["Project Spec", "Project_Spec"]
+      activity_description: ["Activity Description", "Description", "Activity_Description"]
+      start_date: ["Start Date", "Start"]
+      end_date: ["End Date", "End"]
+
+    # Accepted date formats for parsing
+    date_formats:
+      - "%m/%d/%Y"
+      - "%-m/%-d/%Y"
+      - "%m/%d/%y"
+      - "%-m/%-d/%y"
+
+  # Category colors should match the spreadsheet legend
+  categories:
+    Electrical: "#E6F2B8"
+    Pavement: "#F4D1C4"
+    Concrete: "#8A6FD1"
+    Demo: "#9E9E9E"
+    Earthwork: "#BFE3CC"
+    Drainage: "#BFE3F2"
+    Striping: "#D9C9F2"
+    General: "#BDBDBD"
+
+development:
+  <<: *default
+
+test:
+  <<: *default
+
+production:
+  <<: *default

@@ -1,0 +1,32 @@
+Activity ID,Category,Activity Description,FAA Spec,Project Spec,Start Date,End Date,Phase
+A13720,Electrical,Install Electrical Pre-cast Sign Foundations,P-610,34 43 13.50 / 03 30 00,4/8/2026,4/17/2026,Phase 1A
+A13740,Electrical,Install Electrical Conduit for Sectionals and 5KV Duct Bank,L-110,34 43 01 / 34 43 16.36,4/11/2026,4/18/2026,Phase 1A
+A13990,Electrical,Install Electrical Transformers Cans & Junction Housing Cans,L-125,34 43 16.41,4/20/2026,4/24/2026,Phase 1A
+A13750,Electrical,Install 5KV Cable and Transformers,L-108,34 43 03 / 34 43 16.03,4/20/2026,4/24/2026,Phase 1A
+A22270,Pavement,Install HMA P-401 Paving around Electrical Structure,P-401,32 12 16.13,5/6/2026,5/7/2026,Phase 1A
+A13710,Electrical,Install Electrical Lighting Can Base & Conduit,L-125,34 43 13.23,5/7/2026,5/9/2026,Phase 1A
+A20040,Electrical,Core and Install Edge Lights and KERF,L-125 / P-606,34 43 13.23 / 34 43 13.19,5/9/2026,5/12/2026,Phase 1A
+A14000,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign",L-108,34 43 03 / 34 43 13.50,5/13/2026,5/16/2026,Phase 1A
+A13920,Electrical,Electrical Testing & Commission,N/A,34 43 33,5/18/2026,5/18/2026,Phase 1A
+A22580,Demo,Demo Fuel Vault,N/A,02 41 13.29,4/8/2026,4/10/2026,Phase 1A
+A22590,Concrete,F/R/P Fuel Vault,P-610,03 30 00,4/11/2026,4/15/2026,Phase 1A
+A22600,Concrete,Concrete cure for Fuel Vault,P-610,03 30 00,4/16/226,4/25/2026,Phase 1A
+A13680,Pavement,"Sawcut, Conform, Cold Plane HMA",P-101,02 41 19,4/7/2026,4/7/2026,Phase 1A
+A13890,Pavement,Install HMA P403 Leveling,P-403,32 12 16.14,4/27/2026,4/27/2026,Phase 1A
+A13860,Pavement,Install HMA P-401 Paving Night,P-401,32 12 16.13,5/6/2026,5/7/2026,Phase 1A
+A13820,Pavement,Install HMA P-403 Paving Shoulder Night,P-403,32 12 16.14,5/8/2026,5/9/2026,Phase 1A
+A14100,Pavement,Smoothness Test & Correction,P-401,32 12 16.13,5/11/2026,5/11/2026,Phase 1A
+A13870,Striping,Survey Layout & Install Temp Striping,P-620,32 17 23,5/18/2026,5/18/2026,Phase 1A
+A13700,Pavement,Remove Concrete Pavement Twy B,P-101,02 41 19,4/8/2026,4/10/2026,Phase 1A
+A20010,Earthwork,Runway/Taxiway Excavation Twy B,P-152,31 23 00,4/11/2026,4/11/2026,Phase 1A
+A13950,Earthwork,Finish Subgrade Twy B,P-152,31 23 00,4/22/2026,4/22/2026,Phase 1A
+A22160,Earthwork,Proof Roll & Repair Subgrade Twy B,P-152,31 23 00,4/24/2026,4/30/2026,Phase 1A
+A13970,Earthwork,Install Geotextile Fabric & Aggregate Base P-219 Twy B,P-219,32 11 23.12,5/1/2026,5/2/2026,Phase 1A
+A13830,Pavement,Install HMA P-403 Paving - Night,P-403,32 12 16.14,5/4/2026,5/5/2026,Phase 1A
+A13770,Drainage,Remove Drainage Structures,D-751,02 41 13.29,4/8/2026,4/8/2026,Phase 1A
+A13780,Drainage,Remove Drainage Pipe,D-701,02 41 13.23,4/9/2026,4/10/2026,Phase 1A
+A13790,Drainage,Install Drainage Structure,D-751,33 44 13,4/11/2026,4/18/2026,Phase 1A
+A13800,Drainage,Install Drainage Pipe,D-701,33 41 00,4/20/2026,4/21/2026,Phase 1A
+A13900,Pavement,Pavement Cure Period,P-401,32 12 16.13,5/9/2026,6/7/2026,Phase 1A
+A13910,Striping,Install Final Striping,P-620,32 17 23,6/8/2026,6/9/2026,Phase 1A
+A14110,General,Punchlist,N/A,01 70 00,6/10/2026,6/11/2026,Phase 1A
