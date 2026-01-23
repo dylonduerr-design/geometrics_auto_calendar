@@ -24,14 +24,17 @@ default: &default
 
   # Category colors should match the spreadsheet legend
   categories:
-    Electrical: "#5B8DEF" # muted blue
-    Pavement: "#2FA7A1" # muted teal
-    Concrete: "#7D6CCB" # muted violet
-    Demo: "#8B8F97" # neutral gray
-    Earthwork: "#5BAE6A" # muted green
-    Drainage: "#4BA3C7" # muted cyan
-    Striping: "#6D7EF0" # muted indigo
-    General: "#7A8793" # slate
+    Earthwork: "#D35400" # Terracotta
+    Concrete: "#5D6D7E" # Slate Blue
+    Pavement: "#34495E" # Charcoal
+    Demo: "#922B21" # Maroon
+    Electrical: "#F1C40F" # Goldenrod
+    Drainage: "#17A589" # Deep Cyan
+    Environmental: "#1E8449" # Forest Green
+    Striping: "#8E44AD" # Purple
+    Civil: "#FFF207" # Coffee Cream
+    "Env/Civil": "#FFF207" # Coffee Cream (alias)
+    General: "#95A5A6" # Cool Grey
 
 development:
   <<: *default
