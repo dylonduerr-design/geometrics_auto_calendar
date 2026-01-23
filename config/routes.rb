@@ -5,6 +5,10 @@ Rails.application.routes.draw do
   # Can be used by load balancers and uptime monitors to verify that the app is live.
   get "up" => "rails/health#show", as: :rails_health_check
 
+  get  "auth", to: "auth#new"
+  post "auth", to: "auth#create"
+  delete "auth", to: "auth#destroy", as: :logout
+
   root "calendar#index"
   get "/calendar" => "calendar#index"
   post "/schedule_import" => "schedule_imports#create"

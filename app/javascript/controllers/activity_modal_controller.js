@@ -1,7 +1,7 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
-  static targets = ["dialog", "activity", "category", "faaSpec", "projectSpec", "description"]
+  static targets = ["sheet", "activity", "category", "faaSpec", "projectSpec", "description"]
 
   open(event) {
     const el = event.currentTarget
@@ -12,15 +12,21 @@ export default class extends Controller {
     this.projectSpecTarget.textContent = el.dataset.projectSpec || ""
     this.descriptionTarget.textContent = el.dataset.activityDescription || ""
 
-    this.dialogTarget.showModal()
+    this.sheetTarget.classList.add("is-open")
+    this.sheetTarget.setAttribute("aria-hidden", "false")
+    document.body.classList.add("has-sheet")
+
+    const panel = this.sheetTarget.querySelector(".sheet__panel")
+    panel?.focus()
   }
 
   close() {
-    this.dialogTarget.close()
+    this.sheetTarget.classList.remove("is-open")
+    this.sheetTarget.setAttribute("aria-hidden", "true")
+    document.body.classList.remove("has-sheet")
   }
 
-  closeOnBackdrop(event) {
-    // Close when clicking outside the dialog content
-    if (event.target === this.dialogTarget) this.close()
+  closeOnEscape(event) {
+    if (event.key === "Escape") this.close()
   }
 }

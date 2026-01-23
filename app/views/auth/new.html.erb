@@ -1,0 +1,22 @@
+<div class="auth-page">
+  <div class="auth-card">
+    <h1 class="auth-title">Work Schedule</h1>
+    <p class="auth-subtitle">Enter the passcode to continue</p>
+
+    <% if flash[:alert].present? %>
+      <div class="auth-notice auth-notice--error"><%= flash[:alert] %></div>
+    <% end %>
+
+    <%= form_with url: auth_path, method: :post, class: "auth-form" do |f| %>
+      <input
+        type="password"
+        name="passcode"
+        placeholder="Passcode"
+        class="auth-input"
+        autofocus
+        required
+      />
+      <button type="submit" class="btn btn--primary">Continue</button>
+    <% end %>
+  </div>
+</div>

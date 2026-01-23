@@ -1,19 +1,9 @@
-<div class="page" data-controller="activity-modal">
+<div class="page" data-controller="activity-modal" data-action="keydown@window->activity-modal#closeOnEscape">
   <header class="toolbar">
     <div class="toolbar__left">
       <h1 class="title">Work Schedule</h1>
       <div class="subtitle">
         Week system: Week 1 starts <%= @base_monday.strftime('%b %-d, %Y') %> (Monday)
-      </div>
-    </div>
-
-    <div class="toolbar__right">
-      <div class="upload">
-        <%= form_with url: schedule_import_path, method: :post, multipart: true, class: "upload__form" do %>
-          <input class="upload__file" type="file" name="file" accept=".csv,text/csv" required />
-          <button class="btn" type="submit">Upload CSV</button>
-        <% end %>
-        <%= button_to "Import bundled sample", schedule_import_path, method: :post, params: { use_default: 1 }, class: "btn btn--secondary" %>
       </div>
     </div>
   </header>
@@ -27,7 +17,7 @@
 
   <% if @needs_import %>
     <div class="notice">
-      No activities imported yet. Click <strong>Import CSV</strong> to load <%= ScheduleConfig.data_file %>.
+      No activities imported yet. Ask the admin to load the schedule data.
     </div>
   <% end %>
 
@@ -81,7 +71,7 @@
                   <span class="filter__dot" style="--dot: #c2410c"></span>
                 </label>
 
-                <button type="submit" name="phase_focus" value="<%= phase %>" class="phase-pill" title="Zoom to <%= phase %>">
+                <button type="submit" name="phase_focus" value="<%= phase %>" class="phase-pill <%= "is-active" if enabled %>" title="Zoom to <%= phase %>">
                   <%= phase %>
                 </button>
               </div>
@@ -99,12 +89,12 @@
           <button type="button" class="btn btn--small btn--secondary" data-action="click->filters#deselectAllCategories">Deselect all</button>
         </div>
       </div>
-      <div class="filters">
+      <div class="filters filters--strip" role="list">
         <% @categories.each do |category| %>
           <% color = ScheduleConfig.color_for_category(category) %>
           <% enabled = @enabled_categories.include?(category) %>
 
-          <div class="filter">
+          <div class="filter" role="listitem">
             <label class="filter__toggle" title="Toggle <%= category %>">
               <input
                 type="checkbox"
@@ -132,7 +122,7 @@
     </div>
   <% end %>
 
-  <section class="calendar" data-controller="timeline">
+  <section class="calendar" data-controller="timeline bar-labels">
     <div class="hover-lines" aria-hidden="true">
       <div class="hover-line hover-line--start" data-timeline-target="lineStart"></div>
       <div class="hover-line hover-line--end" data-timeline-target="lineEnd"></div>
@@ -180,7 +170,7 @@
             data-activity-description="<%= activity.activity_description.to_s %>"
             title="<%= activity.activity_code %> (#{activity.start_date} – #{activity.end_date})"
           >
-            <%= activity.activity_code %>
+            <span class="bar__text"><%= activity.activity_code %></span>
           </div>
         </div>
       <% end %>
@@ -191,34 +181,34 @@
     <% end %>
   </section>
 
-  <dialog class="modal" data-activity-modal-target="dialog" data-action="click->activity-modal#closeOnBackdrop">
-    <div class="modal__card">
-      <div class="modal__header">
-        <div class="modal__title">
-          <span data-activity-modal-target="activity"></span>
-        </div>
+  <div class="sheet" data-activity-modal-target="sheet" aria-hidden="true">
+    <div class="sheet__backdrop" data-action="click->activity-modal#close"></div>
+
+    <aside class="sheet__panel" role="dialog" aria-modal="true" aria-label="Activity details" tabindex="-1">
+      <div class="sheet__header">
+        <div class="sheet__title" data-activity-modal-target="activity"></div>
         <button type="button" class="btn btn--small btn--secondary" data-action="click->activity-modal#close">Close</button>
       </div>
 
-      <div class="modal__meta">
-        <div class="modal__row">
-          <div class="modal__label">Category</div>
-          <div class="modal__value" data-activity-modal-target="category"></div>
+      <div class="sheet__meta">
+        <div class="sheet__row">
+          <div class="sheet__label">Category</div>
+          <div class="sheet__value" data-activity-modal-target="category"></div>
         </div>
-        <div class="modal__row">
-          <div class="modal__label">FAA Spec</div>
-          <div class="modal__value" data-activity-modal-target="faaSpec"></div>
+        <div class="sheet__row">
+          <div class="sheet__label">FAA Spec</div>
+          <div class="sheet__value" data-activity-modal-target="faaSpec"></div>
         </div>
-        <div class="modal__row">
-          <div class="modal__label">Project Spec</div>
-          <div class="modal__value" data-activity-modal-target="projectSpec"></div>
+        <div class="sheet__row">
+          <div class="sheet__label">Project Spec</div>
+          <div class="sheet__value" data-activity-modal-target="projectSpec"></div>
         </div>
       </div>
 
-      <div class="modal__section">
-        <div class="modal__label">Activity Description</div>
-        <div class="modal__textbox" data-activity-modal-target="description"></div>
+      <div class="sheet__section">
+        <div class="sheet__label">Activity Description</div>
+        <div class="sheet__textbox" data-activity-modal-target="description"></div>
       </div>
-    </div>
-  </dialog>
+    </aside>
+  </div>
 </div>

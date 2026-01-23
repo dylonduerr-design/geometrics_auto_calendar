@@ -24,14 +24,14 @@ default: &default
 
   # Category colors should match the spreadsheet legend
   categories:
-    Electrical: "#E6F2B8"
-    Pavement: "#F4D1C4"
-    Concrete: "#8A6FD1"
-    Demo: "#9E9E9E"
-    Earthwork: "#BFE3CC"
-    Drainage: "#BFE3F2"
-    Striping: "#D9C9F2"
-    General: "#BDBDBD"
+    Electrical: "#5B8DEF" # muted blue
+    Pavement: "#2FA7A1" # muted teal
+    Concrete: "#7D6CCB" # muted violet
+    Demo: "#8B8F97" # neutral gray
+    Earthwork: "#5BAE6A" # muted green
+    Drainage: "#4BA3C7" # muted cyan
+    Striping: "#6D7EF0" # muted indigo
+    General: "#7A8793" # slate
 
 development:
   <<: *default

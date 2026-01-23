@@ -30,33 +30,6 @@ class CalendarController < ApplicationController
     @end_week = params[:end_week].presence&.to_i || @start_week
     @end_week = @start_week if @end_week < @start_week
 
-    @phases = Activity.distinct.order(:phase).pluck(:phase).compact.map(&:to_s).reject(&:blank?)
-    phase_focus = params[:phase_focus].to_s.presence
-    selected_phases = Array(params[:phases]).map(&:to_s).reject(&:blank?)
-
-    @enabled_phases = if phase_focus.present?
-                        [phase_focus]
-                      elsif selected_phases.empty?
-                        @phases
-                      else
-                        selected_phases
-                      end
-
-    if phase_focus.present?
-      phase_min = Activity.where(phase: phase_focus).minimum(:start_date)
-      phase_max = Activity.where(phase: phase_focus).maximum(:end_date)
-
-      if phase_min.present? && phase_max.present?
-        @start_week = Schedule::Week.week_number_for_date(phase_min)
-        @end_week = Schedule::Week.week_number_for_date(phase_max)
-        @end_week = @start_week if @end_week < @start_week
-      end
-    end
-
-    @range_start = Schedule::Week.monday_for_week_number(@start_week)
-    @range_end = (Schedule::Week.monday_for_week_number(@end_week) + 6)
-    @days = (@range_start..@range_end).to_a
-
     config_categories = ScheduleConfig.category_colors.keys
     db_categories = Activity.distinct.order(:category).pluck(:category)
     @categories = (config_categories + db_categories).uniq
@@ -90,6 +63,43 @@ class CalendarController < ApplicationController
                           else
                             (selected_categories + selected_specs_by_category.select { |_k, v| v.present? }.keys).uniq
                           end
+
+    @phases = Activity.distinct.order(:phase).pluck(:phase).compact.map(&:to_s).reject(&:blank?)
+    phase_focus = params[:phase_focus].to_s.presence
+    selected_phases = Array(params[:phases]).map(&:to_s).reject(&:blank?)
+
+    @enabled_phases = if phase_focus.present?
+                        [phase_focus]
+                      elsif selected_phases.empty?
+                        @phases
+                      else
+                        selected_phases
+                      end
+
+    if phase_focus.present?
+      phase_base = Activity.where(phase: phase_focus)
+      categories_with_spec = selected_specs_by_category.keys
+      categories_without_spec = @enabled_categories - categories_with_spec
+
+      scoped_for_zoom = Activity.none
+      scoped_for_zoom = scoped_for_zoom.or(phase_base.where(category: categories_without_spec)) if categories_without_spec.any?
+      selected_specs_by_category.each do |category, spec|
+        scoped_for_zoom = scoped_for_zoom.or(phase_base.where(category: category, faa_spec: spec))
+      end
+
+      phase_min = scoped_for_zoom.minimum(:start_date)
+      phase_max = scoped_for_zoom.maximum(:end_date)
+
+      if phase_min.present? && phase_max.present?
+        @start_week = Schedule::Week.week_number_for_date(phase_min)
+        @end_week = Schedule::Week.week_number_for_date(phase_max)
+        @end_week = @start_week if @end_week < @start_week
+      end
+    end
+
+    @range_start = Schedule::Week.monday_for_week_number(@start_week)
+    @range_end = (Schedule::Week.monday_for_week_number(@end_week) + 6)
+    @days = (@range_start..@range_end).to_a
 
     base = Activity.overlapping(@range_start, @range_end)
     base = base.where(phase: @enabled_phases) if @enabled_phases.any?
