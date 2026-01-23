@@ -16,6 +16,8 @@ class CalendarController < ApplicationController
       @categories = ScheduleConfig.category_colors.keys
       @specs_by_category = {}
       @enabled_categories = @categories
+      @phases = []
+      @enabled_phases = []
       return
     end
 
@@ -27,6 +29,29 @@ class CalendarController < ApplicationController
     @start_week = params[:start_week].presence&.to_i || @week_numbers.first
     @end_week = params[:end_week].presence&.to_i || @start_week
     @end_week = @start_week if @end_week < @start_week
+
+    @phases = Activity.distinct.order(:phase).pluck(:phase).compact.map(&:to_s).reject(&:blank?)
+    phase_focus = params[:phase_focus].to_s.presence
+    selected_phases = Array(params[:phases]).map(&:to_s).reject(&:blank?)
+
+    @enabled_phases = if phase_focus.present?
+                        [phase_focus]
+                      elsif selected_phases.empty?
+                        @phases
+                      else
+                        selected_phases
+                      end
+
+    if phase_focus.present?
+      phase_min = Activity.where(phase: phase_focus).minimum(:start_date)
+      phase_max = Activity.where(phase: phase_focus).maximum(:end_date)
+
+      if phase_min.present? && phase_max.present?
+        @start_week = Schedule::Week.week_number_for_date(phase_min)
+        @end_week = Schedule::Week.week_number_for_date(phase_max)
+        @end_week = @start_week if @end_week < @start_week
+      end
+    end
 
     @range_start = Schedule::Week.monday_for_week_number(@start_week)
     @range_end = (Schedule::Week.monday_for_week_number(@end_week) + 6)
@@ -58,15 +83,16 @@ class CalendarController < ApplicationController
 
     # If the user submitted the form (e.g., clicked "Deselect all"), allow an explicit
     # "no categories" state. On initial page load (no params), default to all categories.
-    explicit_filtering = params.key?(:categories) || params.key?(:spec_by_category)
+    explicit_category_filtering = params.key?(:categories) || params.key?(:spec_by_category)
 
     @enabled_categories = if selected_categories.empty? && selected_specs_by_category.empty?
-                            explicit_filtering ? [] : @categories
+                            explicit_category_filtering ? [] : @categories
                           else
                             (selected_categories + selected_specs_by_category.select { |_k, v| v.present? }.keys).uniq
                           end
 
     base = Activity.overlapping(@range_start, @range_end)
+    base = base.where(phase: @enabled_phases) if @enabled_phases.any?
 
     categories_with_spec = selected_specs_by_category.keys
     categories_without_spec = @enabled_categories - categories_with_spec

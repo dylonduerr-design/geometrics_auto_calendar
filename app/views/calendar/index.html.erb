@@ -61,6 +61,34 @@
           <%= @range_start.strftime('%b %-d, %Y') %> – <%= @range_end.strftime('%b %-d, %Y') %>
         </div>
       </div>
+
+      <% if @phases.present? %>
+        <div class="control control--span-2">
+          <div class="control__label">Phases</div>
+          <div class="phase-help">Toggle phases with the circle. Click a phase to zoom the date range.</div>
+          <div class="phase-filters">
+            <% @phases.each do |phase| %>
+              <% enabled = @enabled_phases.include?(phase) %>
+              <div class="phase-filter">
+                <label class="filter__toggle" title="Toggle <%= phase %>">
+                  <input
+                    type="checkbox"
+                    name="phases[]"
+                    value="<%= phase %>"
+                    <%= "checked" if enabled %>
+                    data-action="change->filters#submit"
+                  />
+                  <span class="filter__dot" style="--dot: #c2410c"></span>
+                </label>
+
+                <button type="submit" name="phase_focus" value="<%= phase %>" class="phase-pill" title="Zoom to <%= phase %>">
+                  <%= phase %>
+                </button>
+              </div>
+            <% end %>
+          </div>
+        </div>
+      <% end %>
     </div>
 
     <div class="controls__filters">

@@ -109,6 +109,52 @@ body {
 	gap: 12px;
 }
 
+.control--span-2 {
+	grid-column: 1 / -1;
+}
+
+.phase-help {
+	margin-top: -2px;
+	color: var(--muted);
+	font-size: 12px;
+}
+
+.phase-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 10px;
+}
+
+.phase-filter {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.phase-pill {
+	display: inline-flex;
+	align-items: center;
+	height: 30px;
+	padding: 0 12px;
+	border-radius: 999px;
+	border: 1px solid #b45309;
+	background: color-mix(in srgb, #c2410c 18%, white);
+	color: #7c2d12;
+	font-size: 12px;
+	font-weight: 800;
+	cursor: pointer;
+}
+
+.phase-pill:hover {
+	filter: brightness(0.98);
+}
+
+.phase-pill:focus {
+	outline: 2px solid #111827;
+	outline-offset: 2px;
+}
+
 .control {
 	background: var(--panel);
 	border: 1px solid var(--border);
