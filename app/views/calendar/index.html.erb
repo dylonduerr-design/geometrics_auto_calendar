@@ -1,6 +1,18 @@
-<div class="page" data-controller="activity-modal theme" data-action="keydown@window->activity-modal#closeOnEscape">
+<div class="page" data-controller="activity-modal theme user-guide" data-action="keydown@window->activity-modal#closeOnEscape">
   <header class="toolbar">
-    <h1 class="title">Work Schedule</h1>
+    <div class="toolbar__left">
+      <h1 class="title">Work Schedule</h1>
+
+      <button
+        type="button"
+        class="user-guide-btn"
+        data-action="click->user-guide#start"
+        aria-label="Open user guide"
+        title="Open user guide"
+      >
+        USER GUIDE
+      </button>
+    </div>
 
     <button
       type="button"
@@ -34,31 +46,14 @@
 
   <%= form_with url: calendar_path, method: :get, data: { controller: "filters" }, class: "schedule-form" do |f| %>
     <div class="schedule-top">
-      <div class="schedule-card schedule-card--info" data-controller="collapsible">
+      <div class="schedule-card schedule-card--weeks">
         <div class="schedule-card__header">
-          <div class="schedule-card__title">Summary</div>
-          <button type="button" class="icon-btn" data-collapsible-target="toggle" data-action="click->collapsible#toggle" aria-expanded="true" aria-label="Collapse summary" title="Collapse/expand">
-            <span class="icon-btn__chevron" aria-hidden="true"></span>
-          </button>
+          <div class="schedule-card__title">Weeks</div>
         </div>
-        <div class="schedule-card__body" data-collapsible-target="body">
+        <div class="schedule-card__body">
           <div class="subtitle">
             Week system: Week 1 starts <%= @base_monday.strftime('%b %-d, %Y') %> (Monday)
           </div>
-          <div class="subtitle">
-            Visible range: <%= @range_start.strftime('%-m/%-d/%y') %> to <%= @range_end.strftime('%-m/%-d/%y') %>
-          </div>
-        </div>
-      </div>
-
-      <div class="schedule-card schedule-card--weeks" data-controller="collapsible">
-        <div class="schedule-card__header">
-          <div class="schedule-card__title">Weeks</div>
-          <button type="button" class="icon-btn" data-collapsible-target="toggle" data-action="click->collapsible#toggle" aria-expanded="true" aria-label="Collapse weeks" title="Collapse/expand">
-            <span class="icon-btn__chevron" aria-hidden="true"></span>
-          </button>
-        </div>
-        <div class="schedule-card__body" data-collapsible-target="body">
           <div class="week-controls">
             <div class="control">
               <label class="control__label" for="start_week">Start week</label>
@@ -93,19 +88,19 @@
       </div>
     </div>
 
-    <div class="schedule-card schedule-card--specs" data-controller="collapsible">
+    <div class="schedule-card schedule-card--specs is-collapsed" data-controller="collapsible" data-collapsible-collapsed-value="true">
       <div class="schedule-card__header">
         <div class="schedule-card__title">Spec Categories</div>
         <div class="schedule-card__actions">
           <button type="button" class="btn btn--small" data-action="click->filters#selectAllCategories">Select all</button>
           <button type="button" class="btn btn--small btn--secondary" data-action="click->filters#deselectAllCategories">Deselect all</button>
-          <button type="button" class="icon-btn" data-collapsible-target="toggle" data-action="click->collapsible#toggle" aria-expanded="true" aria-label="Collapse spec categories" title="Collapse/expand">
+          <button type="button" class="icon-btn" data-collapsible-target="toggle" data-action="click->collapsible#toggle" aria-expanded="false" aria-label="Collapse/expand spec categories" title="Collapse/expand">
             <span class="icon-btn__chevron" aria-hidden="true"></span>
           </button>
         </div>
       </div>
 
-      <div class="schedule-card__body" data-collapsible-target="body">
+      <div class="schedule-card__body" data-collapsible-target="body" hidden>
         <div class="spec-help">Toggle categories with the circle. Use “Select all / Deselect all” to quickly show or hide groups.</div>
 
         <div class="filters filters--strip" role="list">
@@ -142,19 +137,19 @@
     </div>
 
     <% if @phases.present? %>
-      <div class="schedule-card schedule-card--phases" data-controller="collapsible">
+      <div class="schedule-card schedule-card--phases is-collapsed" data-controller="collapsible" data-collapsible-collapsed-value="true">
         <div class="schedule-card__header">
           <div class="schedule-card__title">Phases</div>
           <div class="schedule-card__actions">
             <button type="button" class="btn btn--small" data-action="click->filters#selectAllPhases">Select all</button>
             <button type="button" class="btn btn--small btn--secondary" data-action="click->filters#deselectAllPhases">Deselect all</button>
-            <button type="button" class="icon-btn" data-collapsible-target="toggle" data-action="click->collapsible#toggle" aria-expanded="true" aria-label="Collapse phases" title="Collapse/expand">
+            <button type="button" class="icon-btn" data-collapsible-target="toggle" data-action="click->collapsible#toggle" aria-expanded="false" aria-label="Collapse/expand phases" title="Collapse/expand">
               <span class="icon-btn__chevron" aria-hidden="true"></span>
             </button>
           </div>
         </div>
 
-        <div class="schedule-card__body" data-collapsible-target="body">
+        <div class="schedule-card__body" data-collapsible-target="body" hidden>
           <div class="phase-help">Toggle phases with the circle. Click a phase to zoom the date range.</div>
 
           <div class="phase-filters">
@@ -272,5 +267,36 @@
         <div class="sheet__textbox" data-activity-modal-target="description"></div>
       </div>
     </aside>
+  </div>
+
+  <dialog class="modal user-guide-modal" data-user-guide-target="dialog" aria-label="User guide">
+    <div class="modal__card user-guide__card">
+      <div class="modal__header">
+        <div>
+          <div class="modal__title">User guide</div>
+          <div class="user-guide__counter" data-user-guide-target="stepCounter"></div>
+        </div>
+
+        <div class="user-guide__header-actions">
+          <button type="button" class="btn btn--small btn--secondary" data-action="click->user-guide#restart">Restart</button>
+          <button type="button" class="btn btn--small" data-action="click->user-guide#close">Close</button>
+        </div>
+      </div>
+
+      <div class="user-guide__text" data-user-guide-target="stepText"></div>
+
+      <div class="user-guide__footer">
+        <button type="button" class="btn btn--small btn--secondary" data-action="click->user-guide#back">Back</button>
+        <button type="button" class="btn btn--small" data-action="click->user-guide#skip">Next</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="tutorial-overlay" data-user-guide-target="overlay" hidden>
+    <div class="tutorial-overlay__shade" data-user-guide-target="shadeTop"></div>
+    <div class="tutorial-overlay__shade" data-user-guide-target="shadeLeft"></div>
+    <div class="tutorial-overlay__shade" data-user-guide-target="shadeRight"></div>
+    <div class="tutorial-overlay__shade" data-user-guide-target="shadeBottom"></div>
+    <div class="tutorial-overlay__spotlight" data-user-guide-target="spotlight" aria-hidden="true"></div>
   </div>
 </div>

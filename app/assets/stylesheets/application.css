@@ -89,6 +89,14 @@ html[data-theme="dark"] .filter__name {
 	margin-bottom: 14px;
 }
 
+.toolbar__left {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	min-width: 0;
+	flex-wrap: wrap;
+}
+
 .schedule-form {
 	display: flex;
 	flex-direction: column;
@@ -100,12 +108,6 @@ html[data-theme="dark"] .filter__name {
 	display: grid;
 	grid-template-columns: 1fr;
 	gap: 10px;
-}
-
-@media (min-width: 960px) {
-	.schedule-top {
-		grid-template-columns: 320px 1fr;
-	}
 }
 
 .schedule-card {
@@ -744,6 +746,128 @@ select {
 
 .modal::backdrop {
 	background: rgba(17, 24, 39, 0.5);
+}
+
+/* User guide button */
+.user-guide-btn {
+	appearance: none;
+	border: 1px solid #15803d;
+	background: #16a34a;
+	color: #ffffff;
+	font-weight: 900;
+	letter-spacing: 0.03em;
+	border-radius: 10px;
+	padding: 7px 10px;
+	font-size: 12px;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+.user-guide-btn:hover {
+	filter: brightness(0.98);
+}
+
+.user-guide-btn:focus {
+	outline: 2px solid #111827;
+	outline-offset: 2px;
+}
+
+html[data-theme="dark"] .user-guide-btn:focus {
+	outline-color: #e5e7eb;
+}
+
+/* User guide modal should not add another dim layer; overlay handles it. */
+.user-guide-modal::backdrop {
+	background: transparent;
+}
+
+.user-guide__card {
+	width: min(640px, calc(100vw - 32px));
+}
+
+.user-guide__counter {
+	margin-top: 2px;
+	color: var(--muted);
+	font-size: 12px;
+	font-weight: 700;
+}
+
+.user-guide__header-actions {
+	display: inline-flex;
+	gap: 8px;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+}
+
+.user-guide__text {
+	white-space: pre-wrap;
+	line-height: 1.45;
+	font-size: 14px;
+	margin-bottom: 12px;
+}
+
+.user-guide__footer {
+	display: flex;
+	justify-content: space-between;
+	gap: 10px;
+}
+
+/* Dimmed overlay with cutout spotlight (four panels + a ring). */
+.tutorial-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 120;
+	pointer-events: none;
+}
+
+.tutorial-overlay__shade {
+	position: fixed;
+	background: rgba(17, 24, 39, 0.62);
+	pointer-events: auto;
+}
+
+.tutorial-overlay__spotlight {
+	position: fixed;
+	border-radius: 14px;
+	box-shadow:
+		0 0 0 2px rgba(34, 197, 94, 0.95),
+		0 0 0 10px rgba(34, 197, 94, 0.18);
+	background: transparent;
+	pointer-events: none;
+	animation: tutorial-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes tutorial-pulse {
+	0% {
+		filter: drop-shadow(0 0 0 rgba(34, 197, 94, 0));
+	}
+	50% {
+		filter: drop-shadow(0 0 10px rgba(34, 197, 94, 0.25));
+	}
+	100% {
+		filter: drop-shadow(0 0 0 rgba(34, 197, 94, 0));
+	}
+}
+
+/* Keep tutorial modal above overlay (dialog is top-layer, but this helps). */
+.user-guide-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 130;
+}
+
+.user-guide-modal--corner {
+	margin: 0;
+	position: fixed;
+	top: 14px;
+	left: 14px;
+	right: auto;
+	bottom: auto;
+}
+
+.user-guide-modal--corner .modal__card {
+	margin: 0;
+	width: min(520px, calc(100vw - 28px));
 }
 
 .phase-badge {
