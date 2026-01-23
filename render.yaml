@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: auto-calendar
+    runtime: docker
+    region: oregon
+    plan: starter
+
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+
+    # Render requires the service to listen on $PORT.
+    # Thruster listens on port 80 by default, so we point it at $PORT.
+    dockerCommand: >
+      bash -lc 'export THRUSTER_HTTP_PORT="${PORT}"; exec ./bin/thrust ./bin/rails server'
+
+    healthCheckPath: /up
+
+    # This app uses SQLite in production (storage/*.sqlite3), plus Solid Queue/Cache/Cable DBs.
+    # You must attach a persistent disk or your data will be lost on deploy.
+    disk:
+      name: rails-storage
+      mountPath: /rails/storage
+      sizeGB: 10
+
+    envVars:
+      - key: RAILS_ENV
+        value: production
+      - key: RAILS_MASTER_KEY
+        sync: false
+      - key: SOLID_QUEUE_IN_PUMA
+        value: "true"
+      - key: RAILS_LOG_TO_STDOUT
+        value: "1"
+      - key: RAILS_SERVE_STATIC_FILES
+        value: "1"
