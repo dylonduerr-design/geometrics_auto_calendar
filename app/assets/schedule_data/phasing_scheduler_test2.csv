@@ -258,4 +258,338 @@ A10980,General,Open Taxiway V & E (Phase 2N.2),N/A,N/A,7/27/2026,7/27/2026,Phase
 A3570,Pavement,Pavement Cure Period (Phase 2N.2),P-401,32 12 16.13,7/16/2026,8/14/2026,Phase 2N.2 - RWY 1R-19L
 A3680,Pavement,Groove Pavement (Phase 2N.2),P-621,32 01 26.71,8/15/2026,8/20/2026,Phase 2N.2 - RWY 1R-19L
 A4310,Striping,Install Final Striping (Phase 2N.2),P-620,32 17 23,8/21/2026,8/22/2026,Phase 2N.2 - RWY 1R-19L
+A21780,General,Phase 2S Temp Striping/Electrical Commission Finish,N/A,N/A,8/7/2026,8/7/2026,"Phase 2S - TWY W,G,L"
+A20660,General,"Close Taxiway L,L2,H,M, M1",N/A,02 01 00,6/22/2026,6/22/2026,"Phase 2S - TWY W,G,L"
+A15690,General,Install Taxiway Guidance Signs & Low profile Barricades,N/A,02 21 01,6/22/2026,6/22/2026,"Phase 2S - TWY W,G,L"
+A15700,General,Cover Signs/Lights,N/A,02 21 01,6/22/2026,6/22/2026,"Phase 2S - TWY W,G,L"
+A15710,Striping,"Survey/Layout, Obliterate & Install/Shift Temp Pavement markings",P-620,32 17 23 / 32 01 11.53,6/22/2026,6/22/2026,"Phase 2S - TWY W,G,L"
+A15720,General,Survey/Layout & Demo Limits,N/A,02 01 00,6/23/2026,6/23/2026,"Phase 2S - TWY W,G,L"
+A15730,Environmental,Install SWPPP,C-102,31 32 16.16,6/23/2026,6/23/2026,"Phase 2S - TWY W,G,L"
+A15740,General,Utility Locating & Potholing,N/A,02 22 25 / 02 22 26,6/23/2026,6/23/2026,"Phase 2S - TWY W,G,L"
+A20670,General,Survey/Control Verify Grades,N/A,02 01 00,6/23/2026,6/23/2026,"Phase 2S - TWY W,G,L"
+A15750,Earthwork,Mow & Clear,P-151,31 11 00,6/24/2026,6/24/2026,"Phase 2S - TWY W,G,L"
+A23070,General,Install Taxiway Guidance Signs & Low profile Barricades,N/A,02 21 01,5/4/2026,5/6/2026,"Phase 2S - TWY W,G,L"
+A23090,General,Cover Signs/Lights - Twy W West,N/A,02 21 01,5/4/2026,5/4/2026,"Phase 2S - TWY W,G,L"
+A23100,Striping,"Survey/Layout, Obliterate & Install/Shift Temp Pavement markings",P-620,32 17 23 / 32 01 11.53,5/5/2026,5/5/2026,"Phase 2S - TWY W,G,L"
+A23110,General,Survey/Layout & Demo Limits - Twy W West,N/A,02 01 00,5/5/2026,5/5/2026,"Phase 2S - TWY W,G,L"
+A23120,Environmental,Install SWPPP - Twy W West,C-102,31 32 16.16,5/5/2026,5/5/2026,"Phase 2S - TWY W,G,L"
+A23130,General,Utility Locating & Potholing - Twy W West,N/A,02 22 25 / 02 22 26,5/5/2026,5/5/2026,"Phase 2S - TWY W,G,L"
+A23140,General,Survey/Control Verify Grades - Twy W West,N/A,02 01 00,5/5/2026,5/5/2026,"Phase 2S - TWY W,G,L"
+A23080,Earthwork,Mow & Clear - Twy W West,P-151,31 11 00,5/6/2026,5/6/2026,"Phase 2S - TWY W,G,L"
+A15870,Pavement,Full Depth Shoulder Removal - Twy W East,P-101,02 41 19,6/26/2026,6/29/2026,"Phase 2S - TWY W,G,L"
+A15780,Earthwork,Runway/Taxiway Excavation - Twy W East,P-152,31 23 00,6/30/2026,7/2/2026,"Phase 2S - TWY W,G,L"
+A15940,Earthwork,Finish Subgrade -Twy W East,P-152,31 23 00,7/6/2026,7/6/2026,"Phase 2S - TWY W,G,L"
+A22870,Electrical,Install Electrical Conduit for Sectionals and 5KV Duct Bank,L-110,34 43 01,7/6/2026,7/10/2026,"Phase 2S - TWY W,G,L"
+A22880,Electrical,Install 5KV Cable and Transformers - Twy W East,L-108,34 43 03,7/11/2026,7/15/2026,"Phase 2S - TWY W,G,L"
+A15960,Earthwork,Proof Roll & Repair Subgrade - Twy W East,P-152,31 23 00,7/11/2026,7/17/2026,"Phase 2S - TWY W,G,L"
+A15980,Pavement,Install Geotextile Fabric & Aggregate Base P-209,P-209,32 11 23 / 31 23 23,7/16/2026,7/18/2026,"Phase 2S - TWY W,G,L"
+A15990,Pavement,Install Geotextile Fabric & Aggregate Base P-209 Shoulder,P-209,32 11 23 / 31 23 23,7/18/2026,7/21/2026,"Phase 2S - TWY W,G,L"
+A16010,Pavement,Install HMA P-403 Paving - Night - Twy W East,P-403,32 12 16.14,7/20/2026,7/22/2026,"Phase 2S - TWY W,G,L"
+A22840,Electrical,Install Electrical Lighting & RWSL Can Base & Conduit (Encased),L-125 / L-110,34 43 13.23 / 34 43 16.41,7/22/2026,7/28/2026,"Phase 2S - TWY W,G,L"
+A22890,Electrical,"Concrete cure for Encased Elec Conduit, Cans & Housing (Rapid Set)",P-610,03 30 00,7/29/2026,7/29/2026,"Phase 2S - TWY W,G,L"
+A22900,Pavement,Install HMA P-401 Paving - Night - Twy W East,P-401,32 12 16.13,7/30/2026,8/1/2026,"Phase 2S - TWY W,G,L"
+A22850,Electrical,Core and Install Light Base Extensions - Twy W East,L-125,34 43 13.23,8/1/2026,8/5/2026,"Phase 2S - TWY W,G,L"
+A22860,Electrical,Core and Install Edge Lights and KERF - Twy W East,L-125 / P-606,34 43 13.23 / 34 43 13.19,8/1/2026,8/6/2026,"Phase 2S - TWY W,G,L"
+A22930,Pavement,Full Depth Shoulder Removal - Twy W West,P-101,02 41 19,5/7/2026,5/9/2026,"Phase 2S - TWY W,G,L"
+A22920,Earthwork,Runway/Taxiway Excavation - Twy W West,P-152,31 23 00,5/11/2026,5/13/2026,"Phase 2S - TWY W,G,L"
+A22960,Earthwork,Finish Subgrade -Twy W West,P-152,31 23 00,5/15/2026,5/15/2026,"Phase 2S - TWY W,G,L"
+A23030,Electrical,Install Electrical Conduit for Sectionals and 5KV Duct Bank,L-110,34 43 01,5/15/2026,5/20/2026,"Phase 2S - TWY W,G,L"
+A22950,Earthwork,Proof Roll & Repair Subgrade - Twy W West,P-152,31 23 00,5/16/2026,5/22/2026,"Phase 2S - TWY W,G,L"
+A23040,Electrical,Install 5KV Cable and Transformers - Twy W West,L-108,34 43 03,5/21/2026,5/27/2026,"Phase 2S - TWY W,G,L"
+A22970,Pavement,Install Geotextile Fabric & Aggregate Base P-209,P-209,32 11 23 / 31 23 23,5/26/2026,5/28/2026,"Phase 2S - TWY W,G,L"
+A22980,Pavement,Install Geotextile Fabric & Aggregate Base P-209 Shoulder,P-209,32 11 23 / 31 23 23,5/26/2026,5/28/2026,"Phase 2S - TWY W,G,L"
+A22940,Pavement,Install HMA P-403 Paving - Night - Twy W West,P-403,32 12 16.14,5/29/2026,6/4/2026,"Phase 2S - TWY W,G,L"
+A22990,Electrical,Install Electrical Lighting & RWSL Can Base & Conduit (Encased),L-125 / L-110,34 43 13.23 / 34 43 16.41,6/4/2026,6/10/2026,"Phase 2S - TWY W,G,L"
+A23020,Electrical,"Concrete cure for Encased Elec Conduit, Cans & Housing (Rapid Set)",P-610,03 30 00,6/11/2026,6/11/2026,"Phase 2S - TWY W,G,L"
+A23050,Pavement,Install HMA P-401 Paving - Night - Twy W West,P-401,32 12 16.13,6/12/2026,6/18/2026,"Phase 2S - TWY W,G,L"
+A23000,Electrical,Core and Install Light Base Extensions - Twy W West,L-125,34 43 13.23,6/18/2026,6/22/2026,"Phase 2S - TWY W,G,L"
+A23010,Electrical,Core and Install Edge Lights and KERF - Twy W West,L-125 / P-606,34 43 13.23 / 34 43 13.19,6/18/2026,6/23/2026,"Phase 2S - TWY W,G,L"
+A20720,Pavement,"Sawcut, Conform, Cold Plane HMA - Rwy 1R",P-101,02 41 19,6/24/2026,6/27/2026,"Phase 2S - TWY W,G,L"
+A20920,Pavement,Install HMA P-401 Paving Night - Rwy 1R,P-401,32 12 16.13,7/15/2026,7/21/2026,"Phase 2S - TWY W,G,L"
+A20950,Pavement,Install HMA P-403 Paving Shoulder Night - Rwy 1R,P-403,32 12 16.14,7/22/2026,7/22/2026,"Phase 2S - TWY W,G,L"
+A22630,Pavement,Emulsified Asphalt Seal Coat P-608 - Rwy 1R,P-608,32 12 36.13,7/23/2026,7/24/2026,"Phase 2S - TWY W,G,L"
+A20680,Electrical,Remove/Salvage Lights & Electrical Cans & Conduits,N/A,34 98 00,6/23/2026,6/25/2026,"Phase 2S - TWY W,G,L"
+A20760,Electrical,Install Electrical Pre-cast Sign Foundations & Conduit,L-110,34 43 13.50 / 34 43 01,6/30/2026,7/8/2026,"Phase 2S - TWY W,G,L"
+A20890,Electrical,Install Electrical Lighting Can Base & Conduit (Concrete encased),L-125 / L-110,34 43 13.23 / 34 43 01,6/27/2026,7/11/2026,"Phase 2S - TWY W,G,L"
+A20900,Electrical,Install RWSL Cans Base & Conduit (Concrete encased),N/A,34 43 16.41,6/27/2026,7/11/2026,"Phase 2S - TWY W,G,L"
+A20910,Electrical,"Concrete cure for Encased Elec Conduit, Cans & Housing (Rapid Set)",P-610,03 30 00,7/11/2026,7/14/2026,"Phase 2S - TWY W,G,L"
+A20690,Electrical,Install Electrical Conduit for Sectionals and 5KV Duct Bank,L-110,34 43 01,6/30/2026,7/18/2026,"Phase 2S - TWY W,G,L"
+A20710,Electrical,Install 5KV Cable and Transformers - Rwy 1R,L-108,34 43 03,7/20/2026,7/24/2026,"Phase 2S - TWY W,G,L"
+A20930,Electrical,Core and Install Light Base Extensions - Rwy 1R,L-125,34 43 13.23,7/21/2026,7/24/2026,"Phase 2S - TWY W,G,L"
+A20700,Electrical,Install Electrical Transformers Cans & Junction Housing Cans,L-115,34 43 13.70,7/8/2026,7/24/2026,"Phase 2S - TWY W,G,L"
+A22640,Pavement,Install HMA P-401 Paving around Electrical Structure,P-401,32 12 16.13,7/25/2026,7/28/2026,"Phase 2S - TWY W,G,L"
+A20940,Electrical,Core and Install Edge Lights and KERF - Rwy 1R,L-125 / P-606,34 43 13.23 / 34 43 13.19,7/22/2026,7/28/2026,"Phase 2S - TWY W,G,L"
+A20800,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign",L-108,34 43 03 / 34 43 13.50,7/29/2026,8/6/2026,"Phase 2S - TWY W,G,L"
+A15840,Pavement,"Sawcut, Conform, Cold Plane HMA - Twy G, L",P-101,02 41 19,6/25/2026,6/29/2026,"Phase 2S - TWY W,G,L"
+A22830,Pavement,Inner Layer Chip Seal - Twy L,P-609,32 12 36.15,6/30/2026,7/1/2026,"Phase 2S - TWY W,G,L"
+A16080,Pavement,Install HMA P-403 Leveling Course Twy L,P-403,32 12 16.14,7/2/2026,7/6/2026,"Phase 2S - TWY W,G,L"
+A16060,Pavement,"Install HMA P-401 Paving Night - Twy G, L",P-401,32 12 16.13,7/11/2026,7/16/2026,"Phase 2S - TWY W,G,L"
+A16070,Pavement,"Install HMA P-403 Paving Shoulder Night - Twy G, L",P-403,32 12 16.14,7/22/2026,7/25/2026,"Phase 2S - TWY W,G,L"
+A15760,Electrical,Remove/Salvage Lights & Electrical Cans & Conduits,N/A,34 98 00,6/23/2026,6/24/2026,"Phase 2S - TWY W,G,L"
+A21840,Electrical,"Install 5KV Duct Bank Crossing - Twy G, L",L-110,34 43 01,6/30/2026,6/30/2026,"Phase 2S - TWY W,G,L"
+A16020,Electrical,Install Electrical Lighting Base Cans & Conduits (Concrete encased),L-125 / L-110,34 43 13.23 / 34 43 01,6/30/2026,7/10/2026,"Phase 2S - TWY W,G,L"
+A16040,Electrical,"Concrete cure for Encased Elec Conduit, Cans & Housing (Rapid Set)",P-610,03 30 00,7/11/2026,7/11/2026,"Phase 2S - TWY W,G,L"
+A15890,Electrical,Install Electrical Pre-cast Sign Foundations,N/A,34 43 13.50,6/30/2026,7/11/2026,"Phase 2S - TWY W,G,L"
+A15810,Electrical,Install Electrical Conduit for Sectionals and 5KV Duct Bank,L-110,34 43 01,7/1/2026,7/11/2026,"Phase 2S - TWY W,G,L"
+A22650,Pavement,Install HMA P-401 Paving around Electrical Structure,P-401,32 12 16.13,7/13/2026,7/15/2026,"Phase 2S - TWY W,G,L"
+A15830,Electrical,"Install 5KV Cable and Transformers - Twy G, L",L-108,34 43 03,7/13/2026,7/16/2026,"Phase 2S - TWY W,G,L"
+A16090,Electrical,"Core and Install Light Base Extensions - Twy G, L",L-125,34 43 13.23,7/16/2026,7/18/2026,"Phase 2S - TWY W,G,L"
+A15920,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign",L-108,34 43 03 / 34 43 13.50,7/13/2026,7/18/2026,"Phase 2S - TWY W,G,L"
+A15820,Electrical,Install Electrical Transformers Cans & Junction Housing Cans,L-115,34 43 13.70,7/13/2026,7/21/2026,"Phase 2S - TWY W,G,L"
+A16190,Electrical,Install Electrical Lighting Base Cans & Conduits Shoulders,L-125 / L-110,34 43 13.23 / 34 43 01,7/25/2026,7/30/2026,"Phase 2S - TWY W,G,L"
+A21560,General,Utility Locating & Potholing (Infield),N/A,02 22 25 / 02 22 26,6/25/2026,6/26/2026,"Phase 2S - TWY W,G,L"
+A21570,Earthwork,Infeild Cut to Fill (Infield),P-152,31 23 00,6/27/2026,6/29/2026,"Phase 2S - TWY W,G,L"
+A21580,Earthwork,Finish Grade (Infield),P-152,31 23 00,7/15/2026,7/16/2026,"Phase 2S - TWY W,G,L"
+A15860,Env/Civil,Apply Gorilla Snot Application (Infield),C-102,31 32 16.16,7/17/2026,7/17/2026,"Phase 2S - TWY W,G,L"
+A15790,Drainage,Remove Drainage Structure & Pipe (Phase 2S) - Twy W,D-751 / D-701,02 41 13.29 / 02 41 13.23,6/30/2026,7/1/2026,"Phase 2S - TWY W,G,L"
+A16000,Drainage,Remove & Repalce Strom Drain Pipe (TW G Crossing),D-701,33 41 00,7/1/2026,7/2/2026,"Phase 2S - TWY W,G,L"
+A15910,Drainage,Install Drainage Structure (Phase 2S) - Twy,D-751,33 44 13,7/2/2026,7/11/2026,"Phase 2S - TWY W,G,L"
+A15930,Drainage,Install Drainage Pipe (Phase 2S) - Infield,D-701,33 41 00,7/13/2026,7/14/2026,"Phase 2S - TWY W,G,L"
+A20990,Pavement,Smoothness Test & Correction (Phase 2S) - Rwy,P-401,32 12 16.13,7/22/2026,7/24/2026,"Phase 2S - TWY W,G,L"
+A20970,Striping,Survey Layout & Install Temp Striping (Phase 2S) - Rwy,P-620,32 17 23,7/25/2026,7/27/2026,"Phase 2S - TWY W,G,L"
+A16140,Pavement,Smoothness Test & Correction (Phase 2S) - Twy,P-401,32 12 16.13,8/1/2026,8/4/2026,"Phase 2S - TWY W,G,L"
+A16100,Striping,Survey Layout & Install Temp Striping (Phase 2S) - Twy,P-620,32 17 23,8/5/2026,8/6/2026,"Phase 2S - TWY W,G,L"
+A21000,General,"Open Taxiway L,L2,H,M, M1 (Phase 2S)",N/A,N/A,8/7/2026,8/7/2026,"Phase 2S - TWY W,G,L"
+A16150,Electrical,Electrical Testing & Commision (Phase 2S) - Twy,N/A,N/A,8/7/2026,8/7/2026,"Phase 2S - TWY W,G,L"
+A20960,Electrical,Electrical Testing & Commision (Phase 2S) - Twy,N/A,N/A,8/7/2026,8/7/2026,"Phase 2S - TWY W,G,L"
+A16110,Pavement,Pavement Cure Period (Phase 2S),P-401,32 12 16.13,8/1/2026,8/30/2026,"Phase 2S - TWY W,G,L"
+A16200,Electrical,Groove Pavement (Phase 2S),P-621,32 01 26.71,8/31/2026,9/1/2026,"Phase 2S - TWY W,G,L"
+A16170,Striping,Install Final Striping (Phase 2S),P-620,32 17 23,9/2/2026,9/4/2026,"Phase 2S - TWY W,G,L"
+A16180,General,Punchlist (Phase 2S),N/A,N/A,9/5/2026,9/9/2026,"Phase 2S - TWY W,G,L"
+A16460,General,Close Txy F,N/A,02 01 00,8/8/2026,8/8/2026,Phase 3 - TWY F (N)
+A16220,General,Install Taxiway Guidance Signs & Low profile Barricades,N/A,02 21 01,8/10/2026,8/10/2026,Phase 3 - TWY F (N)
+A16230,General,Cover Signs/Lights (Phase 3- F),N/A,02 21 01,8/10/2026,8/10/2026,Phase 3 - TWY F (N)
+A16240,Striping,"Survey/Layout, Obliterate & Install/Shift Temp Pavement markings",P-620,32 17 23 / 32 01 11.53,8/10/2026,8/10/2026,Phase 3 - TWY F (N)
+A22660,General,Install Contractor Access Channelization & Rope Line,N/A,02 21 01,8/10/2026,8/10/2026,Phase 3 - TWY F (N)
+A22670,General,Relocate Blast Fence,N/A,02 01 00,8/10/2026,8/10/2026,Phase 3 - TWY F (N)
+A16300,General,Survey/Control Verify Grades,N/A,02 01 00,8/11/2026,8/11/2026,Phase 3 - TWY F (N)
+A16250,General,Survey/Layout & Demo Limits,N/A,02 01 00,8/11/2026,8/11/2026,Phase 3 - TWY F (N)
+A16260,Environmental,Install SWPPP,C-102,31 32 16.16,8/11/2026,8/11/2026,Phase 3 - TWY F (N)
+A16700,Electrical,Relocate & Run Temp 5 KV Line,N/A,34 98 01,8/11/2026,8/15/2026,Phase 3 - TWY F (N)
+A16770,Earthwork,Field Sampling Subgrade for Lime Treatment,P-155,31 32 13.19,8/18/2026,8/18/2026,Phase 3 - TWY F (N)
+A16290,Pavement,"Sawcut, Conform, Cold Plane HMA Day - Rwy",P-101,02 41 19,8/15/2026,8/17/2026,Phase 3 - TWY F (N)
+A16590,Pavement,Install HMA P-403 Leveling Rwy,P-403,32 12 16.14,8/26/2026,8/26/2026,Phase 3 - TWY F (N)
+A16580,Pavement,Install HMA P-401 RW Paving Night - Rwy,P-401,32 12 16.13,8/27/2026,8/28/2026,Phase 3 - TWY F (N)
+A16620,Pavement,Install HMA P-403 Paving Shoulder Night - Rwy,P-403,32 12 16.14,8/29/2026,9/1/2026,Phase 3 - TWY F (N)
+A16280,Electrical,Remove/Salvage Lights - Rwy,N/A,34 98 00,8/13/2026,8/14/2026,Phase 3 - TWY F (N)
+A21870,Electrical,Install 5KV Directional Bore - Rwy,N/A,33 05 07.14,8/17/2026,8/19/2026,Phase 3 - TWY F (N)
+A16450,Electrical,Install Electrical Lighting Can Base & Conduit (Concrete encased),L-125 / L-110,34 43 13.23 / 34 43 01,8/18/2026,8/22/2026,Phase 3 - TWY F (N)
+A16540,Electrical,"Concrete cure for Encased Elec Conduit, Cans & Housing (Rapid Set)",P-610,03 30 00,8/24/2026,8/25/2026,Phase 3 - TWY F (N)
+A16560,Electrical,Core and Install Light Base Extensions - Rwy,L-125,34 43 13.23,8/28/2026,8/31/2026,Phase 3 - TWY F (N)
+A16570,Electrical,Core and Install Edge Lights - Rwy,L-125,34 43 13.23,8/28/2026,9/1/2026,Phase 3 - TWY F (N)
+A16670,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign",L-108,34 43 03 / 34 43 13.50,9/2/2026,9/4/2026,Phase 3 - TWY F (N)
+A17000,Pavement,"Sawcut, Conform, Cold Plane HMA Day - Twy",P-101,02 41 19,8/13/2026,8/14/2026,Phase 3 - TWY F (N)
+A16470,Pavement,Install HMA P-403 Leveling - Twy,P-403,32 12 16.14,9/4/2026,9/4/2026,Phase 3 - TWY F (N)
+A16440,Pavement,Install HMA P-403 TW Paving Night - Twy,P-403,32 12 16.14,9/5/2026,9/14/2026,Phase 3 - TWY F (N)
+A16550,Pavement,Install HMA P-401 RW Paving Night (Phase 3- F) - Twy,P-401,32 12 16.13,9/19/2026,9/22/2026,Phase 3 - TWY F (N)
+A16600,Pavement,Install HMA P-403 Paving Shoulder Night - Twy,P-403,32 12 16.14,9/23/2026,9/25/2026,Phase 3 - TWY F (N)
+A16740,Electrical,Remove/Salvage Lights - Twy,N/A,34 98 00,8/11/2026,8/12/2026,Phase 3 - TWY F (N)
+A16760,Electrical,Install 5KV Directional Bore - Twy,N/A,33 05 07.14,8/17/2026,8/20/2026,Phase 3 - TWY F (N)
+A21860,Electrical,Install 5KV Cable and Transformers - Twy,L-108,34 43 03,8/21/2026,8/25/2026,Phase 3 - TWY F (N)
+A16900,Electrical,Install Electrical Lighting Can Base & Conduit (Concrete encased),L-125 / L-110,34 43 13.23 / 34 43 01,9/8/2026,9/18/2026,Phase 3 - TWY F (N)
+A16910,Electrical,Install RWSL Cans Base & Conduit (Concrete encased),N/A,34 43 16.41,9/8/2026,9/18/2026,Phase 3 - TWY F (N)
+A16920,Electrical,"Concrete cure for Encased Elec Conduit, Cans & Housing (Rapid Set)",P-610,03 30 00,9/17/2026,9/19/2026,Phase 3 - TWY F (N)
+A16950,Electrical,Core and Install Light Base Extensions - Twy,L-125,34 43 13.23,9/22/2026,9/24/2026,Phase 3 - TWY F (N)
+A16990,Electrical,Core and Install Edge Lights - Twy,L-125,34 43 13.23,9/22/2026,9/25/2026,Phase 3 - TWY F (N)
+A16510,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign",L-108,34 43 03 / 34 43 13.50,9/26/2026,9/30/2026,Phase 3 - TWY F (N)
+A16710,Pavement,Remove Twy Full Depth Day - Twy,P-101,02 41 19,8/15/2026,8/20/2026,Phase 3 - TWY F (N)
+A16310,Earthwork,Taxiway Excavation - Twy,P-152,31 23 00,8/19/2026,8/21/2026,Phase 3 - TWY F (N)
+A16390,Earthwork,Finish Subgrade - Twy,P-152,31 23 00,8/20/2026,8/22/2026,Phase 3 - TWY F (N)
+A16780,Earthwork,Proof Roll and Treat,P-152,31 23 00,8/24/2026,8/31/2026,Phase 3 - TWY F (N)
+A16400,Earthwork,Install Geotextile Fabric & Aggregate Base P-209,P-209,32 11 23 / 31 23 23,8/29/2026,9/3/2026,Phase 3 - TWY F (N)
+A16270,General,Utility Locating & Potholing - Infield,N/A,02 22 25 / 02 22 26,8/12/2026,8/14/2026,Phase 3 - TWY F (N)
+A16720,Pavement,Remove Twy F1 Full Depth Night - Infield,P-101,02 41 19,8/15/2026,8/20/2026,Phase 3 - TWY F (N)
+A16730,Earthwork,Backfill Twy F1 - Infield,N/A,31 23 23,8/21/2026,8/24/2026,Phase 3 - TWY F (N)
+A16410,Earthwork,Infeild Earthwork Cut to Fill - Infield,P-152,31 23 00,8/21/2026,8/25/2026,Phase 3 - TWY F (N)
+A16430,Earthwork,Finish Infeild Grade - Infield,P-152,31 23 00,8/27/2026,8/29/2026,Phase 3 - TWY F (N)
+A16350,Env/Civil,Gorilla Snot Application - Infield,C-102,31 32 16.16,8/31/2026,8/31/2026,Phase 3 - TWY F (N)
+A16320,Electrical,Install Electrical Conduit for Sectionals and 5KV Duct Bank,L-110,34 43 01,8/21/2026,8/27/2026,Phase 3 - TWY F (N)
+A16420,Electrical,Install Electrical Precast Sign Foundations,N/A,34 43 13.50,8/26/2026,9/3/2026,Phase 3 - TWY F (N)
+A16750,Electrical,Install Electrical Transformers Cans & Junction Housing Cans,L-115,34 43 13.70,9/4/2026,9/5/2026,Phase 3 - TWY F (N)
+A22680,Pavement,Install HMA P-401 Paving around Electrical Structure Twy,P-401,32 12 16.13,9/23/2026,9/24/2026,Phase 3 - TWY F (N)
+A16340,Drainage,Remove Drainage Pipe - Infield,D-701,02 41 13.23,8/18/2026,8/20/2026,Phase 3 - TWY F (N)
+A16330,Drainage,Remove Drainage Structures - Infield,D-751,02 41 13.29,8/15/2026,8/21/2026,Phase 3 - TWY F (N)
+A16370,Drainage,"Install Drainage Pipe 12""/ 18"" RCP - Infield",D-701,33 41 00,8/21/2026,8/25/2026,Phase 3 - TWY F (N)
+A16360,Drainage,Install Drainage Structure - Infield,D-751,33 44 13,8/22/2026,8/26/2026,Phase 3 - TWY F (N)
+A16380,Drainage,"Install Drainage Pipe 18"" RCP - Infield",D-701,33 41 00,8/26/2026,8/26/2026,Phase 3 - TWY F (N)
+A16630,Pavement,Smoothness Test & Correction,P-401,32 12 16.13,9/25/2026,9/28/2026,Phase 3 - TWY F (N)
+A22690,Drainage,Raise Utilities to Grade,D-751,33 44 13,9/25/2026,9/28/2026,Phase 3 - TWY F (N)
+A16650,Striping,Survey Layout & Install Temp Striping - Rwy Twy,P-620,32 17 23,9/29/2026,9/29/2026,Phase 3 - TWY F (N)
+A16660,Electrical,Electrical Testing & Commision,N/A,34 43 33,10/1/2026,10/1/2026,Phase 3 - TWY F (N)
+A16610,Pavement,Pavement Cure Period,P-401,32 12 16.13,9/25/2026,10/24/2026,Phase 3 - TWY F (N)
+A16680,Striping,Install Final Striping,P-620,32 17 23,10/26/2026,10/28/2026,Phase 3 - TWY F (N)
+A21160,General,Install Taxiway Guidance Signs & Low profile Barricades,N/A,02 21 01,6/22/2026,6/22/2026,Phase 3 - RWY 1R-19L
+A21170,General,Cover Signs/Lights ,N/A,02 21 01,6/22/2026,6/22/2026,Phase 3 - RWY 1R-19L
+A21180,Striping,"Survey/Layout, Obliterate & Install/Shift Temp Pavement markings",P-620,32 17 23 / 32 01 11.53,6/22/2026,6/26/2026,Phase 3 - RWY 1R-19L
+A20230,General,Survey Control - Verify Grade ,N/A,02 01 00,6/23/2026,6/25/2026,Phase 3 - RWY 1R-19L
+A21190,General,Survey/Layout & Demo Limits ,N/A,02 01 00,6/23/2026,6/26/2026,Phase 3 - RWY 1R-19L
+A21200,Environmental,Install SWPPP ,C-102,31 32 16.16,6/23/2026,6/26/2026,Phase 3 - RWY 1R-19L
+A21070,Pavement,"Sawcut, Conform, Cold Plane HMA Day  - Rwy",P-101,02 41 19,6/27/2026,7/2/2026,Phase 3 - RWY 1R-19L
+A21120,Pavement,Install HMA P-403 Levelling  Rwy,P-403,32 12 16.14,7/15/2026,7/16/2026,Phase 3 - RWY 1R-19L
+A21090,Pavement,Install HMA P-401 RW Paving Night  - Rwy,P-401,32 12 16.13,7/17/2026,7/22/2026,Phase 3 - RWY 1R-19L
+A21110,Pavement,Install HMA P-403 Paving Shoulder Night  - Rwy,P-403,32 12 16.14,7/23/2026,7/25/2026,Phase 3 - RWY 1R-19L
+A21060,Electrical,Remove/Salvage Lights & RWSL  - Rwy,N/A,34 98 00,6/23/2026,6/26/2026,Phase 3 - RWY 1R-19L
+A21050,Electrical,Install Electrical Lighting Can Base & Conduit (Concrete encased),L-125 / L-110,34 43 13.23 / 34 43 01,7/6/2026,7/11/2026,Phase 3 - RWY 1R-19L
+A21080,Electrical,"Concrete cure for Encased Elec Conduit, Cans & Housing (Rapid Set)",P-610,03 30 00,7/13/2026,7/14/2026,Phase 3 - RWY 1R-19L
+A21150,Electrical,"Install Edge Light Secondary Cables, Fixtures and Electrical Sign",L-108,34 43 03 / 34 43 13.50,7/25/2026,7/27/2026,Phase 3 - RWY 1R-19L
+A21100,Electrical,Core and Install Light Base Extensions  - Rwy,L-125,34 43 13.23,7/22/2026,7/29/2026,Phase 3 - RWY 1R-19L
+A21140,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign",L-108,34 43 03 / 34 43 13.50,7/30/2026,8/4/2026,Phase 3 - RWY 1R-19L
+A21020,Civil,Replace EMAS Seals (Runway 1R-South)- Phase 3,N/A,N/A,6/23/2026,7/11/2026,Phase 3 - RWY 1R-19L
+A21040,Striping,EMAS Striping (Runway 1R-South)- Phase 3,P-620,32 17 23,7/13/2026,7/16/2026,Phase 3 - RWY 1R-19L
+A20280,Pavement,"Sawcut, Conform, Cold Plane HMA Day  - Twy",P-101,02 41 19,6/30/2026,7/6/2026,Phase 3 - RWY 1R-19L
+A20400,Pavement,Install HMA P-401 RW Paving Night  - Twy,P-401,32 12 16.13,7/9/2026,7/15/2026,Phase 3 - RWY 1R-19L
+A21220,Pavement,Install HMA P-403 Paving Shoulder Night  - Twy,P-403,32 12 16.14,7/16/2026,7/18/2026,Phase 3 - RWY 1R-19L
+A21240,Electrical,Remove/Salvage Lights  - Twy,N/A,34 98 00,6/27/2026,6/29/2026,Phase 3 - RWY 1R-19L
+A20390,Electrical,"Concrete cure for Encased Elec Conduit, Cans & Housing (Rapid Set)",P-610,03 30 00,7/7/2026,7/8/2026,Phase 3 - RWY 1R-19L
+A21260,Electrical,Core and Install Edge Light Light Base Extensions,L-125,34 43 13.23,7/18/2026,7/20/2026,Phase 3 - RWY 1R-19L
+A20370,Electrical,Install Electrical Lighting Can Base & Conduit (Concrete encased),L-125 / L-110,34 43 13.23 / 34 43 01,7/7/2026,7/23/2026,Phase 3 - RWY 1R-19L
+A20410,Electrical,Core and Install Light Base Extensions  - Twy,L-125,34 43 13.23,7/15/2026,7/23/2026,Phase 3 - RWY 1R-19L
+A21230,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign",L-108,34 43 03 / 34 43 13.50,7/24/2026,8/3/2026,Phase 3 - RWY 1R-19L
+A22710,Drainage,Remove Drainage Structures ,D-751,02 41 13.29,7/7/2026,7/7/2026,Phase 3 - RWY 1R-19L
+A22720,Drainage,Remove Drainage Structure & Pipe ,D-751 / D-701,02 41 13.29 / 02 41 13.23,7/7/2026,7/7/2026,Phase 3 - RWY 1R-19L
+A22740,Drainage,Remove & Repalce Strom Drain Pipe ,D-701,33 41 00,7/8/2026,7/9/2026,Phase 3 - RWY 1R-19L
+A22730,Drainage,Install Drainage Structure ,D-751,33 44 13,7/8/2026,7/15/2026,Phase 3 - RWY 1R-19L
+A22750,Drainage,Install Drainage Pipe ,D-701,33 41 00,7/16/2026,7/17/2026,Phase 3 - RWY 1R-19L
+A21290,General,Utility Locating & Potholing  - Infield,N/A,02 22 25 / 02 22 26,6/27/2026,6/27/2026,Phase 3 - RWY 1R-19L
+A21310,Earthwork,Infeild Earthwork Cut to Fill  - Infield,P-152,31 23 00,6/29/2026,6/29/2026,Phase 3 - RWY 1R-19L
+A21270,Electrical,Install Electrical Conduit for Sectionals and 5KV Duct Bank,L-110,34 43 01,6/29/2026,7/6/2026,Phase 3 - RWY 1R-19L
+A21300,Electrical,Install Electrical Transformers Cans & Junction Housing Cans,L-115,34 43 13.70,7/7/2026,7/8/2026,Phase 3 - RWY 1R-19L
+A20550,Electrical,Install Electrical Precast Sign Foundations ,N/A,34 43 13.50,6/29/2026,7/9/2026,Phase 3 - RWY 1R-19L
+A20510,Earthwork,Finish Infeild Grade  - Infield,P-152,31 23 00,7/18/2026,7/18/2026,Phase 3 - RWY 1R-19L
+A21280,Env/Civil,Gorilla Snot Application  - Infield,C-102,31 32 16.16,7/20/2026,7/20/2026,Phase 3 - RWY 1R-19L
+A22760,Pavement,Install HMA P-401 Paving around Electrical Structure,P-401,32 12 16.13,7/23/2026,7/24/2026,Phase 3 - RWY 1R-19L
+A21350,Pavement,Smoothness Test & Correction ,P-401,32 12 16.13,7/25/2026,7/27/2026,Phase 3 - RWY 1R-19L
+A21210,Striping,Survey Layout & Install Temp Striping ,P-620,32 17 23,7/28/2026,7/28/2026,Phase 3 - RWY 1R-19L
+A21330,Electrical,Electrical Testing & Commision ,N/A,34 43 33,8/5/2026,8/5/2026,Phase 3 - RWY 1R-19L
+A21320,Pavement,Pavement Cure Period ,P-401,32 12 16.13,7/25/2026,8/28/2026,Phase 3 - RWY 1R-19L
+A17330,Pavement,Groove Pavement ,P-621,32 01 26.71,8/29/2026,9/2/2026,Phase 3 - RWY 1R-19L
+A17290,Striping,Install Final Striping ,P-620,32 17 23,9/3/2026,9/12/2026,Phase 3 - RWY 1R-19L
+A17300,General,Punchlist ,N/A,N/A,9/14/2026,9/15/2026,Phase 3 - RWY 1R-19L
+A17340,General,Install Taxiway Guidance Signs & Low profile Barricades,N/A,02 21 01,8/8/2026,8/8/2026,Phase 3A - RWY 1L-M
+A17350,General,Cover Signs/Lights,N/A,02 21 01,8/8/2026,8/8/2026,Phase 3A - RWY 1L-M
+A21530,General,Survey Control - Verify Grade,N/A,02 01 00,8/10/2026,8/10/2026,Phase 3A - RWY 1L-M
+A17360,Striping,"Survey/Layout, Obliterate & Install/Shift Temp Pavement markings",P-620,32 17 23 / 32 01 11.53,8/10/2026,8/10/2026,Phase 3A - RWY 1L-M
+A17370,General,Survey/Layout & Demo Limits,N/A,02 01 00,8/10/2026,8/10/2026,Phase 3A - RWY 1L-M
+A17380,Environmental,Install SWPPP,C-102,31 32 16.16,8/10/2026,8/10/2026,Phase 3A - RWY 1L-M
+A17390,General,Utility Locating & Potholing,N/A,02 22 25 / 02 22 26,8/10/2026,8/10/2026,Phase 3A - RWY 1L-M
+A20850,Pavement,"Sawcut, Conform, Cold Plane HMA Day - Rwy",P-101,02 41 19,8/11/2026,8/11/2026,Phase 3A - RWY 1L-M
+A21500,Pavement,Install HMA P-403 Leveling RWY,P-403,32 12 16.14,8/20/2026,8/20/2026,Phase 3A - RWY 1L-M
+A21420,Pavement,Install HMA P-401 RW Paving Night - Rwy,P-401,32 12 16.13,8/21/2026,8/21/2026,Phase 3A - RWY 1L-M
+A21440,Pavement,Install HMA P-403 Paving Shoulder Night - Rwy,P-403,32 12 16.14,8/22/2026,8/22/2026,Phase 3A - RWY 1L-M
+A20840,Electrical,Remove/Salvage Lights - Rwy,N/A,34 98 00,8/10/2026,8/11/2026,Phase 3A - RWY 1L-M
+A20860,Electrical,Install Electrical Lighting Can Base & Conduit (Concrete encased),L-125 / L-110,34 43 13.23 / 34 43 01,8/12/2026,8/17/2026,Phase 3A - RWY 1L-M
+A20880,Electrical,"Concrete cure for Encased Elec Conduit, Cans & Housing (Rapid Set)",P-610,03 30 00,8/18/2026,8/19/2026,Phase 3A - RWY 1L-M
+A21430,Electrical,Core and Install Light Base Extensions - Rwy,L-125,34 43 13.23,8/21/2026,8/24/2026,Phase 3A - RWY 1L-M
+A21450,Electrical,Install Electrical RWSL - Rwy,N/A,34 43 16.41,8/21/2026,8/24/2026,Phase 3A - RWY 1L-M
+A21460,Electrical,Core and Install Edge Light and KERF - Rwy,L-125 / P-606,34 43 13.23 / 34 43 13.19,8/22/2026,8/24/2026,Phase 3A - RWY 1L-M
+A21480,Electrical,Install Edge Light and KERF - Rwy,L-125 / P-606,34 43 13.23 / 34 43 13.19,8/25/2026,8/26/2026,Phase 3A - RWY 1L-M
+A21470,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign - Rwy",L-108,34 43 03 / 34 43 13.50,8/27/2026,8/29/2026,Phase 3A - RWY 1L-M
+A21010,Civil,Replace EMAS Seals (Runway 1L-South)- Phase 3,N/A,N/A,8/8/2026,8/31/2026,Phase 3A - RWY 1L-M
+A21030,Striping,EMAS Striping (Runway 1L-South)- Phase 3,P-620,32 17 23,9/1/2026,9/4/2026,Phase 3A - RWY 1L-M
+A17820,Pavement,"Sawcut, Conform, Cold Plane HMA Day - Twy",P-101,02 41 19,8/12/2026,8/13/2026,Phase 3A - RWY 1L-M
+A18110,Pavement,Install HMA P401 Leveling - Twy,P-401,32 12 16.13,8/14/2026,8/14/2026,Phase 3A - RWY 1L-M
+A18100,Pavement,Install HMA P-401 Paving Night - Twy,P-401,32 12 16.13,8/24/2026,8/24/2026,Phase 3A - RWY 1L-M
+A21940,Pavement,Install HMA P-403 Paving Shoulder Night - Rwy,P-403,32 12 16.14,8/25/2026,8/25/2026,Phase 3A - RWY 1L-M
+A21880,Electrical,Install Base Cans & Conduits - Twy,L-125 / L-110,34 43 13.23 / 34 43 01,8/14/2026,8/22/2026,Phase 3A - RWY 1L-M
+A21910,Electrical,Core and Install Edge Light and KERF - Twy,L-125 / P-606,34 43 13.23 / 34 43 13.19,8/25/2026,8/25/2026,Phase 3A - RWY 1L-M
+A21890,Electrical,Core & Install Extension - Twy,L-125,34 43 13.23,8/24/2026,8/27/2026,Phase 3A - RWY 1L-M
+A21900,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign - Twy",L-108,34 43 03 / 34 43 13.50,8/28/2026,8/28/2026,Phase 3A - RWY 1L-M
+A17670,Pavement,Smoothness Test & Correction,P-401,32 12 16.13,8/24/2026,8/25/2026,Phase 3A - RWY 1L-M
+A21520,Striping,Survey Layout & Install Temp Striping - Twy Rwy,P-620,32 17 23,8/26/2026,8/27/2026,Phase 3A - RWY 1L-M
+A17680,Electrical,Electrical Testing & Commision,N/A,34 43 33,8/31/2026,8/31/2026,Phase 3A - RWY 1L-M
+A17660,Pavement,Pavement Cure Period,P-401,32 12 16.13,8/24/2026,9/22/2026,Phase 3A - RWY 1L-M
+A17700,Pavement,Groove Pavement,P-621,32 01 26.71,9/23/2026,9/26/2026,Phase 3A - RWY 1L-M
+A17690,Striping,Install Final Striping,P-620,32 17 23,9/28/2026,10/14/2026,Phase 3A - RWY 1L-M
+A17710,General,Punchlist,N/A,N/A,10/15/2026,10/16/2026,Phase 3A - RWY 1L-M
+A18250,General,Install Taxiway Guidance Signs & Low profile Barricades,N/A,02 21 01,9/1/2026,9/1/2026,Phase 3B - TWY L
+A18260,General,Cover Signs/Lights,N/A,02 21 01,9/1/2026,9/1/2026,Phase 3B - TWY L
+A18270,Striping,"Survey/Layout, Obliterate & Install/Shift Temp Pavement markings",P-620,32 17 23 / 32 01 11.53,9/2/2026,9/2/2026,Phase 3B - TWY L
+A18280,General,Survey/Layout & Demo Limits,N/A,02 01 00,9/2/2026,9/2/2026,Phase 3B - TWY L
+A18290,Environmental,Install SWPPP,C-102,31 32 16.16,9/2/2026,9/2/2026,Phase 3B - TWY L
+A18300,General,Utility Locating & Potholing,N/A,02 22 25 / 02 22 26,9/2/2026,9/2/2026,Phase 3B - TWY L
+A21540,General,Survey Control - Verify Grade,N/A,02 01 00,9/2/2026,9/4/2026,Phase 3B - TWY L
+A22500,Pavement,"Sawcut, Conform, Cold Plane HMA Day - Twy L",P-101,02 41 19,9/5/2026,9/8/2026,Phase 3B - TWY L
+A23150,Pavement,Install HMA P-403 Levelling - Twy L,P-403,32 12 16.14,9/14/2026,9/14/2026,Phase 3B - TWY L
+A22510,Pavement,Install HMA P-401 Paving Night - Twy L,P-401,32 12 16.13,9/15/2026,9/16/2026,Phase 3B - TWY L
+A22520,Pavement,Install HMA P-403 Paving Shoulder Night - Twy L,P-403,32 12 16.14,9/17/2026,9/17/2026,Phase 3B - TWY L
+A18320,Electrical,Remove/Salvage Lights & Electrical Cans & Conduits,N/A,34 98 00,9/3/2026,9/4/2026,Phase 3B - TWY L
+A18380,Electrical,Install Electrical Pre-cast Sign Foundations,N/A,34 43 13.50,9/3/2026,9/5/2026,Phase 3B - TWY L
+A20810,Electrical,Install Electrical Lighting Can Base & Conduit (Concrete encased),L-125 / L-110,34 43 13.23 / 34 43 01,9/9/2026,9/10/2026,Phase 3B - TWY L
+A20820,Electrical,"Concrete cure for Encased Elec. Conduit, Cans&Housing Rapid Set",P-610,03 30 00,9/11/2026,9/12/2026,Phase 3B - TWY L
+A18540,Electrical,Core and Install Light Base Extensions,L-125,34 43 13.23,9/16/2026,9/17/2026,Phase 3B - TWY L
+A18340,Electrical,Install Electrical Transformers Cans & Junction Housing Cans,L-115,34 43 13.70,9/18/2026,9/21/2026,Phase 3B - TWY L
+A18390,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign",L-108,34 43 03 / 34 43 13.50,9/22/2026,9/24/2026,Phase 3B - TWY L
+A18570,Pavement,Smoothness Test & Correction,P-401,32 12 16.13,9/17/2026,9/18/2026,Phase 3B - TWY L
+A18550,Striping,Survey Layout & Install Temp Striping,P-620,32 17 23,9/19/2026,9/21/2026,Phase 3B - TWY L
+A18580,Electrical,Electrical Testing & Commision,N/A,34 43 33,9/25/2026,9/25/2026,Phase 3B - TWY L
+A18560,Pavement,Pavement Cure Period,P-401,32 12 16.13,9/17/2026,10/16/2026,Phase 3B - TWY L
+A18600,Pavement,Groove Pavement,P-621,32 01 26.71,10/17/2026,10/19/2026,Phase 3B - TWY L
+A18590,Striping,Install Final Striping,P-620,32 17 23,10/20/2026,10/22/2026,Phase 3B - TWY L
+A18610,General,Punchlist,N/A,N/A,10/23/2026,10/23/2026,Phase 3B - TWY L
+A19130,General,Cover Signs/Lights,N/A,02 21 01,10/12/2026,10/12/2026,Phase 4 - TWY L to F
+A19120,General,Install Taxiway Guidance Signs & Low profile Barricades,N/A,02 21 01,10/12/2026,10/12/2026,Phase 4 - TWY L to F
+A22770,General,Install Contractor Access Channelization & Rope Line,N/A,02 21 01,10/12/2026,10/12/2026,Phase 4 - TWY L to F
+A22910,General,Install K-Rail around Blast Fence at Millbrae Gate,N/A,02 01 00,10/12/2026,10/12/2026,Phase 4 - TWY L to F
+A19140,Striping,"Survey/Layout, Obliterate & Install/Shift Temp Pavement markings",P-620,32 17 23 / 32 01 11.53,10/13/2026,10/13/2026,Phase 4 - TWY L to F
+A19150,General,Survey/Layout & Demo Limits,N/A,02 01 00,10/13/2026,10/13/2026,Phase 4 - TWY L to F
+A19160,Environmental,Install SWPPP,C-102,31 32 16.16,10/13/2026,10/13/2026,Phase 4 - TWY L to F
+A21510,General,Survey Control - Verify Grade,N/A,02 01 00,10/13/2026,10/13/2026,Phase 4 - TWY L to F
+A19270,Earthwork,Field Sampling Subgrade for Lime Treatment,P-155,31 32 13.19,10/14/2026,10/14/2026,Phase 4 - TWY L to F
+A19170,General,Utility Locating & Potholing,N/A,02 22 25 / 02 22 26,10/13/2026,10/13/2026,Phase 4 - TWY L to F
+A19180,Earthwork,Clear & Grading,P-151,31 11 00,10/14/2026,10/14/2026,Phase 4 - TWY L to F
+A19570,Earthwork,Infield Cut/ Fill,P-152,31 23 00,10/15/2026,10/16/2026,Phase 4 - TWY L to F
+A19260,Env/Civil,Gorilla Snot Application,C-102,31 32 16.16,11/2/2026,11/2/2026,Phase 4 - TWY L to F
+A19420,General,Utility Locating & Potholing,N/A,02 22 25 / 02 22 26,10/14/2026,10/14/2026,Phase 4 - TWY L to F
+A19300,Drainage,Install Drainage CB Strucutre and Convert CB to JB,D-751,33 44 13,10/15/2026,10/16/2026,Phase 4 - TWY L to F
+A19320,Drainage,Install Drainage Pipe,D-701,33 41 00,10/17/2026,10/17/2026,Phase 4 - TWY L to F
+A21790,Pavement,Remove Twy Full Depth Night,P-101,02 41 19,10/17/2026,10/17/2026,Phase 4 - TWY L to F
+A21490,Pavement,Remove Twy Full Depth Day,P-101,02 41 19,10/17/2026,10/17/2026,Phase 4 - TWY L to F
+A19200,Earthwork,Taxiway Excavation,P-152,31 23 00,10/19/2026,10/19/2026,Phase 4 - TWY L to F
+A21800,Earthwork,Finish Subgrade Night,P-152,31 23 00,10/20/2026,10/20/2026,Phase 4 - TWY L to F
+A19330,Earthwork,Finish Subgrade Day,P-152,31 23 00,10/20/2026,10/20/2026,Phase 4 - TWY L to F
+A19340,Earthwork,Over Excavate and Rock,P-152,31 23 00,10/21/2026,10/22/2026,Phase 4 - TWY L to F
+A19360,Pavement,Install Geotextile Fabric & Aggregate Base P-209,P-209,32 11 23 / 31 23 23,10/23/2026,10/26/2026,Phase 4 - TWY L to F
+A19390,Pavement,Install HMA TW P-403 Paving - Night,P-403,32 12 16.14,10/27/2026,11/5/2026,Phase 4 - TWY L to F
+A19370,Pavement,Install Geotextile Fabric & Aggregate Base P-209 Shoulder,P-209,32 11 23 / 31 23 23,11/5/2026,11/7/2026,Phase 4 - TWY L to F
+A19250,Pavement,"Sawcut, Conform, Cold Plane HMA",P-101,02 41 19,10/14/2026,10/16/2026,Phase 4 - TWY L to F
+A19460,Pavement,Install HMA P-403 Leveling,P-403,32 12 16.14,10/27/2026,10/27/2026,Phase 4 - TWY L to F
+A19430,Pavement,Install HMA P-401 Paving Night,P-401,32 12 16.13,11/7/2026,11/10/2026,Phase 4 - TWY L to F
+A19450,Pavement,Install HMA P-403 Paving Shoulder Night,P-403,32 12 16.14,11/12/2026,11/13/2026,Phase 4 - TWY L to F
+A19470,Striping,Survey Layout & Install Temp Striping,P-620,32 17 23,11/18/2026,11/19/2026,Phase 4 - TWY L to F
+A22620,General,Remove K-Rail around Blast Fence at Millbrae Gate,N/A,02 01 00,11/13/2026,11/13/2026,Phase 4 - TWY L to F
+A19490,Pavement,Smoothness Test & Correction,P-401,32 12 16.13,11/13/2026,11/16/2026,Phase 4 - TWY L to F
+A19500,Electrical,Electrical Testing & Commision,N/A,34 43 33,11/20/2026,11/20/2026,Phase 4 - TWY L to F
+A19480,Pavement,Pavement Cure Period,P-401,32 12 16.13,11/13/2026,12/12/2026,Phase 4 - TWY L to F
+A19510,Striping,Install Final Striping,P-620,32 17 23,12/14/2026,12/16/2026,Phase 4 - TWY L to F
+A19520,General,Punchlist,N/A,N/A,12/17/2026,12/19/2026,Phase 4 - TWY L to F
+A19190,Electrical,Remove/Salvage Lights & Electrical Cans & Conduits,N/A,34 98 00,10/13/2026,10/13/2026,Phase 4 - TWY L to F
+A19280,Electrical,Install Electrical Pre-cast Sign Foundations,N/A,34 43 13.50,10/13/2026,10/17/2026,Phase 4 - TWY L to F
+A19400,Electrical,Install Electrical Lighting Can Base & Conduit (Concrete encased),L-125 / L-110,34 43 13.23 / 34 43 01,10/17/2026,10/20/2026,Phase 4 - TWY L to F
+A19220,Electrical,Install Electrical Conduit for Sectionals and 5KV Duct Bank,L-110,34 43 01,10/17/2026,10/21/2026,Phase 4 - TWY L to F
+A19410,Electrical,"Concrete cure for Encased Elec Conduit, Cans & Housing (Rapid Set)",P-610,03 30 00,10/21/2026,10/22/2026,Phase 4 - TWY L to F
+A19230,Electrical,Install Electrical Transformers Cans & Junction Housing Cans,L-115,34 43 13.70,10/22/2026,10/27/2026,Phase 4 - TWY L to F
+A19240,Electrical,Install 5KV Cable and Transformers,L-108,34 43 03,10/28/2026,10/31/2026,Phase 4 - TWY L to F
+A22780,Pavement,Install HMA P-401 Paving around Electrical Structure,P-401,32 12 16.13,11/12/2026,11/13/2026,Phase 4 - TWY L to F
+A21920,Electrical,Core and Install Light Base Extensions,L-125,34 43 13.23,11/10/2026,11/13/2026,Phase 4 - TWY L to F
+A19310,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign",L-108,34 43 03 / 34 43 13.50,11/16/2026,11/19/2026,Phase 4 - TWY L to F
+A19540,General,Cover Signs/Lights,N/A,02 21 01,10/12/2026,10/12/2026,Phase 4A
+A19530,General,Install Taxiway Guidance Signs & Low profile Barricades,N/A,02 21 01,10/12/2026,10/12/2026,Phase 4A
+A19550,Striping,"Survey/Layout, Obliterate & Install/Shift Temp Pavement markings",P-620,32 17 23 / 32 01 11.53,10/13/2026,10/13/2026,Phase 4A
+A19560,General,Survey/Layout & Demo Limits,N/A,02 01 00,10/13/2026,10/13/2026,Phase 4A
+A19600,Electrical,Remove/Salvage Lights & Electrical Cans & Conduits,N/A,34 98 00,10/14/2026,10/14/2026,Phase 4A
+A19810,Electrical,Install Electrical Lighting Can Base & Conduit (Concrete encased),L-125 / L-110,34 43 13.23 / 34 43 01,10/16/2026,10/19/2026,Phase 4A
+A19640,Electrical,Install Electrical Transformers Cans & Junction Housing Cans,L-115,34 43 13.70,10/20/2026,10/20/2026,Phase 4A
+A19820,Electrical,"Concrete cure for Encased Electrical Conduit, Cans & Housing (Rapid Set)",P-610,03 30 00,10/19/2026,10/20/2026,Phase 4A
+A19870,Electrical,Core and Install Light Base Extensions,L-125,34 43 13.23,10/23/2026,10/26/2026,Phase 4A
+A22700,Electrical,Install Electrical RWSL,N/A,34 43 16.41,10/26/2026,10/28/2026,Phase 4A
+A19720,Electrical,"Install Secondary Cables, Fixtures and Electrical Sign",L-108,34 43 03 / 34 43 13.50,10/30/2026,11/2/2026,Phase 4A
+A19660,Pavement,"Sawcut, Conform, Cold Plane HMA",P-101,02 41 19,10/15/2026,10/15/2026,Phase 4A
+A19840,Pavement,Install HMA P-401 Paving Night,P-401,32 12 16.13,10/21/2026,10/22/2026,Phase 4A
+A19860,Pavement,Install HMA P-403 Paving Shoulder Night,P-403,32 12 16.14,10/23/2026,10/23/2026,Phase 4A
+A19880,Striping,Survey Layout & Install Temp Striping,P-620,32 17 23,10/27/2026,10/27/2026,Phase 4A
+A19900,Pavement,Smoothness Test & Correction,P-401,32 12 16.13,10/26/2026,10/26/2026,Phase 4A
+A19910,Electrical,Electrical Testing & Commision,N/A,34 43 33,11/3/2026,11/3/2026,Phase 4A
+A19890,Pavement,Pavement Cure Period,P-401,32 12 16.13,10/23/2026,11/21/2026,Phase 4A
+A19920,Striping,Install Final Striping,P-620,32 17 23,11/23/2026,11/23/2026,Phase 4A
+A19930,General,Punchlist,N/A,N/A,11/24/2026,11/24/2026,Phase 4A
 ,,,,,,,

@@ -15,6 +15,17 @@
 	--muted: #6b7280;
 	--border: #f0f0f0;
 	--panel: #ffffff;
+	--field-border-strong: #d1d5db;
+}
+
+/* Night mode */
+html[data-theme="dark"] {
+	--bg: #0b1220;
+	--text: #f3f4f6;
+	--muted: #9ca3af;
+	--border: #1f2937;
+	--panel: #0f172a;
+	--field-border-strong: #334155;
 }
 
 body {
@@ -23,6 +34,47 @@ body {
 	font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
 	font-size: 14px;
 	line-height: 1.35;
+}
+
+html[data-theme="dark"] .schedule-card,
+html[data-theme="dark"] .control,
+html[data-theme="dark"] .calendar,
+html[data-theme="dark"] .cell,
+html[data-theme="dark"] .row-track,
+html[data-theme="dark"] .sheet__panel,
+html[data-theme="dark"] .auth-card,
+html[data-theme="dark"] .modal__card,
+html[data-theme="dark"] .modal__row,
+html[data-theme="dark"] .sheet__row,
+html[data-theme="dark"] .sheet__section {
+	background: var(--panel);
+	border-color: var(--border);
+}
+
+html[data-theme="dark"] .btn {
+	background: var(--panel);
+	border-color: var(--border);
+	color: var(--text);
+}
+
+html[data-theme="dark"] select {
+	background: var(--panel);
+	border-color: var(--border);
+	color: var(--text);
+}
+
+html[data-theme="dark"] .filter__dot {
+	border-color: var(--text);
+	background: var(--panel);
+}
+
+html[data-theme="dark"] .filter__pill {
+	background: color-mix(in srgb, var(--pill) 18%, #0b1220);
+	border-color: color-mix(in srgb, var(--pill) 30%, #94a3b8);
+}
+
+html[data-theme="dark"] .filter__name {
+	color: var(--text);
 }
 
 .page {
@@ -37,48 +89,150 @@ body {
 	margin-bottom: 14px;
 }
 
+.schedule-form {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	margin-bottom: 14px;
+}
+
+.schedule-top {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 10px;
+}
+
+@media (min-width: 960px) {
+	.schedule-top {
+		grid-template-columns: 320px 1fr;
+	}
+}
+
+.schedule-card {
+	background: #fff;
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	padding: 10px;
+}
+
+.schedule-card__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+}
+
+.schedule-card__title {
+	font-weight: 800;
+	font-size: 12px;
+	color: var(--muted);
+}
+
+.schedule-card__actions {
+	display: inline-flex;
+	alignment-baseline: middle;
+	gap: 8px;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+}
+
+.schedule-card__body {
+	margin-top: 8px;
+}
+
+.icon-btn {
+	width: 28px;
+	height: 28px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	background: var(--panel);
+	color: var(--text);
+	cursor: pointer;
+}
+
+.icon-btn:hover {
+	filter: brightness(0.98);
+}
+
+.icon-btn__chevron {
+	width: 8px;
+	height: 8px;
+	border-right: 2px solid currentColor;
+	border-bottom: 2px solid currentColor;
+	transform: rotate(45deg);
+}
+
+.schedule-card.is-collapsed .icon-btn__chevron {
+	transform: rotate(-45deg);
+}
+
+.spec-help {
+	margin-top: -2px;
+	color: var(--muted);
+	font-size: 12px;
+	margin-bottom: 10px;
+}
+
+.week-controls {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 10px;
+	align-items: start;
+}
+
+.schedule-card--info .subtitle {
+	font-size: 12px;
+}
+
+.schedule-card--info .subtitle + .subtitle {
+	margin-top: 4px;
+}
+
+.schedule-card .control__label {
+	font-size: 11px;
+	margin-bottom: 4px;
+}
+
+.schedule-card select {
+	padding: 5px 7px;
+	font-size: 12px;
+}
+
+.schedule-card .btn--small {
+	padding: 5px 9px;
+	font-size: 11px;
+}
+
+@media (min-width: 960px) {
+	.week-controls {
+		grid-template-columns: 1fr 1fr 1.4fr;
+	}
+}
+
+.week-controls .control {
+	background: transparent;
+	border: none;
+	padding: 0;
+}
+
+/* Make Start/End week fields more prominent */
+.week-controls #start_week,
+.week-controls #end_week {
+	border-width: 2px;
+	border-color: var(--field-border-strong);
+}
+
 .title {
 	margin: 0;
 	font-size: 20px;
 	font-weight: 700;
 }
 
-.subtitle {
-	color: var(--muted);
-	font-size: 13px;
-}
-
-.btn {
-	padding: 8px 12px;
-	border: 1px solid var(--border);
-	border-radius: 8px;
-	background: #fff;
-	cursor: pointer;
-}
-
-.btn--small {
-	padding: 6px 10px;
-	font-size: 12px;
-	border-radius: 999px;
-}
-
-.btn--secondary {
-	background: var(--panel);
-}
-
-.btn:hover {
-	background: var(--panel);
-}
-
-.btn--primary {
-	background: #111827;
-	color: #fff;
-	border-color: #111827;
-}
-
-.btn--primary:hover {
-	background: #1f2937;
-	border-color: #1f2937;
+.controls {
+	/* legacy: schedule page moved to .schedule-form */
 }
 
 .auth-page {
@@ -174,18 +328,30 @@ body {
 .controls {
 	display: grid;
 	grid-template-columns: 1fr;
+	grid-template-areas:
+		"weeks"
+		"phases"
+		"filters";
 	gap: 12px;
 	align-items: start;
 	margin-bottom: 16px;
 }
 
+.controls__phases {
+	grid-area: phases;
+}
+
 @media (min-width: 960px) {
 	.controls {
 		grid-template-columns: 1fr 1.4fr;
+		grid-template-areas:
+			"weeks filters"
+			"phases phases";
 	}
 }
 
 .controls__weeks {
+	grid-area: weeks;
 	display: grid;
 	grid-template-columns: 1fr 1fr;
 	gap: 12px;
@@ -217,8 +383,8 @@ body {
 .phase-pill {
 	display: inline-flex;
 	align-items: center;
-	height: 28px;
-	padding: 0 12px;
+	min-height: 28px;
+	padding: 6px 12px;
 	border-radius: 999px;
 	border: 1px solid transparent;
 	background: transparent;
@@ -226,6 +392,7 @@ body {
 	font-size: 13px;
 	font-weight: 800;
 	cursor: pointer;
+	line-height: 1.1;
 }
 
 .phase-pill.is-active {
@@ -270,6 +437,7 @@ select {
 }
 
 .controls__filters {
+	grid-area: filters;
 	background: #fff;
 	border: 1px solid var(--border);
 	border-radius: 12px;
@@ -286,7 +454,7 @@ select {
 	gap: 10px;
 	align-items: center;
 	justify-content: space-between;
-	margin-bottom: 8px;
+	margin-bottom: 6px;
 }
 
 .filters__bulk {
@@ -299,10 +467,60 @@ select {
 
 .filters {
 	display: flex;
-	gap: 10px;
-	overflow-x: auto;
-	padding-bottom: 4px;
-	-webkit-overflow-scrolling: touch;
+	gap: 8px;
+	flex-wrap: wrap;
+	overflow-x: visible;
+}
+
+.schedule-card--specs .filter {
+	gap: 6px;
+}
+
+.schedule-card--specs .filter__dot {
+	width: 14px;
+	height: 14px;
+}
+
+.schedule-card--specs .filter__pill {
+	padding: 6px 8px;
+	gap: 6px;
+}
+
+.schedule-card--specs .filter__name {
+	font-size: 12px;
+}
+
+.schedule-card--specs .filter__pill select {
+	min-width: 110px;
+	padding: 4px 6px;
+	font-size: 12px;
+}
+
+.schedule-card--phases .phase-filters {
+	gap: 8px;
+}
+
+.schedule-card--phases .filter__dot {
+	width: 14px;
+	height: 14px;
+}
+
+.schedule-card--phases .phase-pill {
+	min-height: 24px;
+	padding: 4px 10px;
+	font-size: 12px;
+}
+
+.calendar {
+	margin-top: 14px;
+}
+
+.schedule-card--specs .filters {
+	margin-top: 8px;
+}
+
+.schedule-card--phases .phase-filters {
+	margin-top: 10px;
 }
 
 .filter {
@@ -339,6 +557,7 @@ select {
 	display: inline-flex;
 	gap: 8px;
 	align-items: center;
+	flex-shrink: 0;
 }
 
 .filter__name {
@@ -362,7 +581,7 @@ select {
 	background: #fff;
 	position: relative;
 	/* Keep the date row visible while scrolling long lists */
-	height: calc(100vh - 240px);
+	height: 60vh;
 	min-height: 420px;
 }
 
@@ -569,7 +788,7 @@ select {
 .sheet__backdrop {
 	position: absolute;
 	inset: 0;
-	background: rgba(17, 24, 39, 0.45);
+	background: rgba(17, 24, 39, 0.36);
 	opacity: 0;
 	transition: opacity 140ms ease;
 }
@@ -583,13 +802,14 @@ select {
 	top: 0;
 	right: 0;
 	height: 100%;
-	width: min(420px, 92vw);
+	width: min(260px, 92vw);
 	background: #fff;
-	border-left: 1px solid var(--border);
+	border-left: 8px solid var(--sheet-accent, transparent);
+	border-right: 1px solid var(--border);
 	box-shadow: -20px 0 60px rgba(0, 0, 0, 0.18);
 	transform: translateX(100%);
 	transition: transform 160ms ease;
-	padding: 14px;
+	padding: 12px;
 	overflow: auto;
 }
 

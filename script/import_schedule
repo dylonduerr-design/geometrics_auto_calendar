@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+
+CSV_PATH="${1:-app/assets/schedule_data/phasing_scheduler_test2.csv}"
+TRUNCATE="${2:-false}"
+
+bin/rails schedule:import["$CSV_PATH","$TRUNCATE"]

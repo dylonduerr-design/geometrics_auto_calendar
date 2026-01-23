@@ -30,4 +30,26 @@ export default class extends Controller {
       box.checked = checked
     })
   }
+
+  selectAllPhases(event) {
+    event?.preventDefault()
+    this.setAllPhaseCheckboxes(true)
+    this.submit()
+  }
+
+  deselectAllPhases(event) {
+    event?.preventDefault()
+    this.setAllPhaseCheckboxes(false)
+    this.submit()
+  }
+
+  setAllPhaseCheckboxes(checked) {
+    const form = this.element.closest("form")
+    if (!form) return
+
+    const boxes = form.querySelectorAll('input[type="checkbox"][name="phases[]"]')
+    boxes.forEach((box) => {
+      box.checked = checked
+    })
+  }
 }
