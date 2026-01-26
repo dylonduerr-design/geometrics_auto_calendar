@@ -138,6 +138,12 @@ export default class extends Controller {
   get steps() {
     return [
       {
+        id: "theme",
+        title: "Switch themes",
+        text: "Use the theme button in the top right to toggle dark/light mode.",
+        selector: '[data-theme-target="toggle"]',
+      },
+      {
         id: "weeks",
         title: "Pick your date range",
         text: "Use Start week and End week to set the visible date range.",

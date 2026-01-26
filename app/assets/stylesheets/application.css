@@ -20,12 +20,12 @@
 
 /* Night mode */
 html[data-theme="dark"] {
-	--bg: #0b1220;
-	--text: #f3f4f6;
-	--muted: #9ca3af;
-	--border: #1f2937;
-	--panel: #0f172a;
-	--field-border-strong: #334155;
+	--bg: #101a2b;
+	--text: #e5e7eb;
+	--muted: #aab2c0;
+	--border: #2a3647;
+	--panel: #162238;
+	--field-border-strong: #3b4a62;
 }
 
 body {
@@ -95,6 +95,92 @@ html[data-theme="dark"] .filter__name {
 	gap: 10px;
 	min-width: 0;
 	flex-wrap: wrap;
+}
+
+.toolbar__center {
+	flex: 1;
+	min-width: 0;
+	display: flex;
+	justify-content: center;
+}
+
+.phase-status {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+	justify-content: center;
+	max-width: 820px;
+}
+
+.phase-status__block {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.phase-status__label {
+	color: var(--muted);
+	font-size: 12px;
+	font-weight: 800;
+}
+
+.phase-status__chip {
+	display: inline-flex;
+	align-items: center;
+	height: 26px;
+	padding: 0 10px;
+	border-radius: 999px;
+	border: 1px solid var(--border);
+	background: color-mix(in srgb, var(--panel) 92%, transparent);
+	color: var(--text);
+	font-size: 12px;
+	font-weight: 800;
+	white-space: nowrap;
+}
+
+.phase-status__chip--link {
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.phase-status__chip--link:hover {
+	filter: brightness(1.02);
+}
+
+.phase-status__chip--link:focus {
+	outline: 2px solid #22c55e;
+	outline-offset: 2px;
+}
+
+.phase-status__chip--muted {
+	color: var(--muted);
+	font-weight: 700;
+}
+
+.phase-status__countdown {
+	font-size: 12px;
+	font-weight: 900;
+	color: var(--text);
+	white-space: nowrap;
+}
+
+.phase-status__divider {
+	width: 1px;
+	height: 22px;
+	background: var(--border);
+}
+
+@media (max-width: 860px) {
+	.toolbar {
+		flex-wrap: wrap;
+		justify-content: flex-start;
+	}
+	.toolbar__center {
+		flex: 0 0 100%;
+		justify-content: flex-start;
+	}
 }
 
 .schedule-form {
@@ -168,7 +254,7 @@ html[data-theme="dark"] .filter__name {
 }
 
 .schedule-card.is-collapsed .icon-btn__chevron {
-	transform: rotate(-45deg);
+	transform: rotate(-135deg);
 }
 
 .spec-help {
@@ -883,6 +969,16 @@ html[data-theme="dark"] .user-guide-btn:focus {
 	font-size: 12px;
 	font-weight: 800;
 	line-height: 1;
+	text-decoration: none;
+}
+
+.phase-badge:hover {
+	filter: brightness(0.98);
+}
+
+.phase-badge:focus {
+	outline: 2px solid #c2410c;
+	outline-offset: 2px;
 }
 
 .phase-badge::before {
@@ -994,7 +1090,8 @@ html[data-theme="dark"] .user-guide-btn:focus {
 .modal__card {
 	width: min(720px, calc(100vw - 32px));
 	margin: 8vh auto 0;
-	background: #fff;
+	background: var(--panel);
+	color: var(--text);
 	border: 1px solid var(--border);
 	border-radius: 16px;
 	box-shadow: 0 20px 70px rgba(0, 0, 0, 0.25);

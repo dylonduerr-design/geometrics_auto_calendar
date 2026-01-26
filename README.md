@@ -20,6 +20,9 @@ During Blueprint creation (or afterwards in the service settings), set:
 
 - `RAILS_MASTER_KEY` (required)
 	- Get this from `config/master.key` in your local environment (it is gitignored and not committed).
+- `APP_PASSCODE` (required)
+	- This is the value checked by `AuthController`.
+	- Note: the `.passcode` file in this repo is gitignored and is not used by production unless you manually plumb it in.
 - Optional (but recommended):
 	- `RAILS_LOG_LEVEL=info`
 	- `WEB_CONCURRENCY=1`
@@ -39,6 +42,32 @@ The container entrypoint runs `bin/rails db:prepare` when the server boots, so t
 
 - Visit `https://<your-service>.onrender.com/up` (health check)
 - Then visit the root app URL
+ 
+## Import schedule data (CSV)
+
+This app includes a schedule CSV at `app/assets/schedule_data/phasing_scheduler_test2.csv` and a rake task to import it into the `activities` table.
+
+### On Render (production)
+
+1. Open your web service in the Render dashboard
+2. Go to **Shell**
+3. Run:
+
+```bash
+bin/rails schedule:import
+```
+
+If you want to wipe existing activities first:
+
+```bash
+bin/rails schedule:import[app/assets/schedule_data/phasing_scheduler_test2.csv,true]
+```
+
+### Locally (development)
+
+```bash
+./script/import_schedule
+```
 
 ### Notes
 

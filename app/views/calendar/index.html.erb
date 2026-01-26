@@ -14,6 +14,48 @@
       </button>
     </div>
 
+    <% if @phase_status.present? && (@phase_status[:current].present? || @phase_status[:next_name].present?) %>
+      <div
+        class="toolbar__center"
+        data-controller="phase-status"
+        data-phase-status-next-start-value="<%= @phase_status[:next_start_at]&.iso8601 %>"
+      >
+        <div class="phase-status" role="status" aria-live="polite">
+          <div class="phase-status__block">
+            <span class="phase-status__label">Current</span>
+            <% Array(@phase_status[:current]).first(2).each do |name| %>
+              <%= link_to name,
+                          url_for(request.query_parameters.merge(phase_focus: name)),
+                          class: "phase-status__chip phase-status__chip--link",
+                          title: "Zoom to #{name}" %>
+            <% end %>
+            <% extra = Array(@phase_status[:current]).size - 2 %>
+            <% if extra.positive? %>
+              <span class="phase-status__chip phase-status__chip--muted">+<%= extra %></span>
+            <% end %>
+            <% if Array(@phase_status[:current]).empty? %>
+              <span class="phase-status__chip phase-status__chip--muted">None</span>
+            <% end %>
+          </div>
+
+          <div class="phase-status__divider" aria-hidden="true"></div>
+
+          <div class="phase-status__block">
+            <span class="phase-status__label">Next</span>
+            <% if @phase_status[:next_name].present? && @phase_status[:next_start_at].present? %>
+              <%= link_to @phase_status[:next_name],
+                          url_for(request.query_parameters.merge(phase_focus: @phase_status[:next_name])),
+                          class: "phase-status__chip phase-status__chip--link",
+                          title: "Zoom to #{@phase_status[:next_name]}" %>
+              <span class="phase-status__countdown" data-phase-status-target="countdown">—</span>
+            <% else %>
+              <span class="phase-status__chip phase-status__chip--muted">None</span>
+            <% end %>
+          </div>
+        </div>
+      </div>
+    <% end %>
+
     <button
       type="button"
       class="btn btn--small btn--secondary"
@@ -88,7 +130,7 @@
       </div>
     </div>
 
-    <div class="schedule-card schedule-card--specs is-collapsed" data-controller="collapsible" data-collapsible-collapsed-value="true">
+    <div class="schedule-card schedule-card--specs is-collapsed" data-controller="collapsible" data-collapsible-collapsed-value="true" data-collapsible-storage-key-value="spec-categories">
       <div class="schedule-card__header">
         <div class="schedule-card__title">Spec Categories</div>
         <div class="schedule-card__actions">
@@ -137,7 +179,7 @@
     </div>
 
     <% if @phases.present? %>
-      <div class="schedule-card schedule-card--phases is-collapsed" data-controller="collapsible" data-collapsible-collapsed-value="true">
+      <div class="schedule-card schedule-card--phases is-collapsed" data-controller="collapsible" data-collapsible-collapsed-value="true" data-collapsible-storage-key-value="phases">
         <div class="schedule-card__header">
           <div class="schedule-card__title">Phases</div>
           <div class="schedule-card__actions">
@@ -204,7 +246,10 @@
             <span class="row-label__code"><%= activity.activity_code %></span>
             <span class="row-label__spec"><%= activity.faa_spec.presence || "N/A" %></span>
             <% if activity.phase.present? %>
-              <span class="phase-badge"><%= activity.phase %></span>
+              <%= link_to activity.phase,
+                          url_for(request.query_parameters.merge(phase_focus: activity.phase.to_s)),
+                          class: "phase-badge",
+                          title: "Zoom to #{activity.phase}" %>
             <% end %>
           </div>
           <div class="row-label__sub"><%= activity.category %></div>

@@ -18,6 +18,8 @@ class CalendarController < ApplicationController
       @enabled_categories = @categories
       @phases = []
       @enabled_phases = []
+
+      @phase_status = { current: [], next_name: nil, next_start_at: nil }
       return
     end
 
@@ -25,6 +27,8 @@ class CalendarController < ApplicationController
     max_date = Activity.maximum(:end_date)
 
     @week_numbers = Schedule::Week.available_week_numbers(min_date:, max_date:)
+
+    @phase_status = compute_phase_status
 
     @start_week = params[:start_week].presence&.to_i || @week_numbers.first
     @end_week = params[:end_week].presence&.to_i || @start_week
@@ -114,5 +118,37 @@ class CalendarController < ApplicationController
     end
 
     @activities = scoped.distinct.order(:category, :start_date, :activity_code)
+  end
+
+  private
+
+  def compute_phase_status
+    rows = Activity
+           .where.not(phase: [nil, ""])
+           .group(:phase)
+           .pluck(:phase, Arel.sql("MIN(start_date)"), Arel.sql("MAX(end_date)"))
+
+    windows = rows.filter_map do |(name, min_start, max_end)|
+      next if name.blank? || min_start.blank? || max_end.blank?
+      { name: name.to_s, start_date: min_start.to_date, end_date: max_end.to_date }
+    end
+
+    today = Time.zone.today
+    current = windows.select { |w| today >= w[:start_date] && today <= w[:end_date] }.map { |w| w[:name] }
+    next_phase = windows
+                 .select { |w| w[:start_date] > today }
+                 .min_by { |w| w[:start_date] }
+
+    next_start_at = if next_phase
+                      Time.zone.local(next_phase[:start_date].year, next_phase[:start_date].month, next_phase[:start_date].day)
+                    end
+
+    {
+      current: current,
+      next_name: next_phase&.fetch(:name, nil),
+      next_start_at: next_start_at,
+    }
+  rescue StandardError
+    { current: [], next_name: nil, next_start_at: nil }
   end
 end

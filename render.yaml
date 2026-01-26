@@ -27,6 +27,8 @@ services:
         value: production
       - key: RAILS_MASTER_KEY
         sync: false
+      - key: APP_PASSCODE
+        sync: false
       - key: SOLID_QUEUE_IN_PUMA
         value: "true"
       - key: RAILS_LOG_TO_STDOUT
