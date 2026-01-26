@@ -1,5 +1,10 @@
 require "active_support/core_ext/integer/time"
 
+# Load .passcode file in development if it exists and ENV var not set
+if ENV["APP_PASSCODE"].blank? && File.exist?(File.expand_path("../../.passcode", __dir__))
+  ENV["APP_PASSCODE"] = File.read(File.expand_path("../../.passcode", __dir__)).strip
+end
+
 Rails.application.configure do
   # Settings specified here will take precedence over those in config/application.rb.
 

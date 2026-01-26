@@ -1153,3 +1153,18 @@ html[data-theme="dark"] .user-guide-btn:focus {
 		grid-template-columns: 1fr;
 	}
 }
+
+/* ========================================
+   Popout Mode Styles
+======================================== */
+body.is-popout .page {
+	padding-top: 0;
+}
+
+body.is-popout .toolbar {
+	padding: 12px 20px;
+}
+
+body.is-popout .calendar {
+	margin-top: 0;
+}

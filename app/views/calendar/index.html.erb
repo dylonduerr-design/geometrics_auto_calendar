@@ -1,17 +1,31 @@
-<div class="page" data-controller="activity-modal theme user-guide" data-action="keydown@window->activity-modal#closeOnEscape">
+<% is_popout = params[:popout] == 'true' %>
+
+<div class="page" data-controller="activity-modal theme user-guide popout" data-action="keydown@window->activity-modal#closeOnEscape">
   <header class="toolbar">
     <div class="toolbar__left">
       <h1 class="title">Work Schedule</h1>
 
-      <button
-        type="button"
-        class="user-guide-btn"
-        data-action="click->user-guide#start"
-        aria-label="Open user guide"
-        title="Open user guide"
-      >
-        USER GUIDE
-      </button>
+      <% unless is_popout %>
+        <button
+          type="button"
+          class="user-guide-btn"
+          data-action="click->user-guide#start"
+          aria-label="Open user guide"
+          title="Open user guide"
+        >
+          USER GUIDE
+        </button>
+
+        <button
+          type="button"
+          class="user-guide-btn"
+          data-action="click->popout#openPopout"
+          aria-label="Pop out calendar"
+          title="Pop out calendar in new window"
+        >
+          POP OUT
+        </button>
+      <% end %>
     </div>
 
     <% if @phase_status.present? && (@phase_status[:current].present? || @phase_status[:next_name].present?) %>
@@ -86,6 +100,7 @@
     </div>
   <% end %>
 
+  <% unless is_popout %>
   <%= form_with url: calendar_path, method: :get, data: { controller: "filters" }, class: "schedule-form" do |f| %>
     <div class="schedule-top">
       <div class="schedule-card schedule-card--weeks">
@@ -219,6 +234,7 @@
       </div>
     <% end %>
   <% end %>
+  <% end %>  <%# Close form_with unless popout %>
 
   <section class="calendar" data-controller="timeline bar-labels calendar-height" data-calendar-height-min-value="420" data-calendar-height-bottom-padding-value="14">
     <div class="hover-lines" aria-hidden="true">
