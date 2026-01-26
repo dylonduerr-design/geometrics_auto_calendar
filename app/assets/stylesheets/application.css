@@ -599,6 +599,10 @@ select {
 	font-size: 12px;
 }
 
+.schedule-card--phases {
+	margin-bottom: 20px;
+}
+
 .calendar {
 	margin-top: 14px;
 }
@@ -1167,4 +1171,34 @@ body.is-popout .toolbar {
 
 body.is-popout .calendar {
 	margin-top: 0;
+}
+
+.popout-button-wrapper {
+	display: flex;
+	justify-content: flex-end;
+	margin-bottom: 12px;
+}
+
+.popout-button {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 12px;
+	font-size: 12px;
+	font-weight: 500;
+	color: var(--text);
+	background: var(--panel);
+	border: 1px solid var(--border);
+	border-radius: 6px;
+	cursor: pointer;
+	transition: all 0.15s ease;
+}
+
+.popout-button:hover {
+	background: var(--bg);
+	border-color: var(--field-border-strong);
+}
+
+.popout-button svg {
+	opacity: 0.7;
 }
